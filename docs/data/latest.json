@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22 10:27",
- "as_of": "2026-12-21",
+ "generated_at": "2026-12-23 09:46",
+ "as_of": "2026-12-22",
  "demo": false,
  "params": {
   "min_market_cap": 10000000000,
@@ -23,24 +23,18 @@
   }
  },
  "fx": {
-  "usd_idr": 18426.0,
-  "date": "2026-12-22"
+  "usd_idr": 18440.0,
+  "date": "2026-12-23"
  },
  "market": {
-  "bench": 7349.160156,
-  "bench_chg": 0.006551,
+  "bench": 7318.069824,
+  "bench_chg": -0.00423,
   "regime": "Sideways",
   "bench_name": "S&P 500",
   "bench_symbol": "^GSPC",
   "universe": 479,
   "scanned": 498,
   "series": [
-   [
-    "2026-06-17",
-    7420.1,
-    7301.28,
-    6897.21
-   ],
    [
     "2026-06-18",
     7500.58,
@@ -814,6 +808,12 @@
     7349.16,
     7429.77,
     7382.46
+   ],
+   [
+    "2026-12-22",
+    7318.07,
+    7419.99,
+    7385.07
    ]
   ],
   "above_sma50": false,
@@ -842,7 +842,7 @@
      "confidence": 1.0,
      "atr_pct": 0.043536,
      "rs_60": 0.126315,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas EMA20 (tren pendek naik)",
       "EMA9 di atas EMA20 (golden cross pendek)",
@@ -948,7 +948,7 @@
      "confidence": 0.85,
      "atr_pct": 0.030492,
      "rs_60": 0.13082,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas EMA20 (tren pendek naik)",
       "EMA9 di atas EMA20 (golden cross pendek)",
@@ -1054,7 +1054,7 @@
      "confidence": 0.85,
      "atr_pct": 0.035193,
      "rs_60": 0.012842,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas EMA20 (tren pendek naik)",
       "EMA9 di atas EMA20 (golden cross pendek)",
@@ -1160,7 +1160,7 @@
      "confidence": 0.85,
      "atr_pct": 0.028708,
      "rs_60": 0.120195,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas EMA20 (tren pendek naik)",
       "EMA9 di atas EMA20 (golden cross pendek)",
@@ -1266,7 +1266,7 @@
      "confidence": 0.85,
      "atr_pct": 0.031546,
      "rs_60": -0.062649,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas EMA20 (tren pendek naik)",
       "EMA9 di atas EMA20 (golden cross pendek)",
@@ -1372,7 +1372,7 @@
      "confidence": 0.85,
      "atr_pct": 0.024359,
      "rs_60": 0.115205,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas EMA20 (tren pendek naik)",
       "EMA9 di atas EMA20 (golden cross pendek)",
@@ -1478,7 +1478,7 @@
      "confidence": 0.85,
      "atr_pct": 0.042097,
      "rs_60": 0.118862,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas EMA20 (tren pendek naik)",
       "EMA9 di atas EMA20 (golden cross pendek)",
@@ -1584,7 +1584,7 @@
      "confidence": 0.85,
      "atr_pct": 0.031021,
      "rs_60": 0.112003,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas EMA20 (tren pendek naik)",
       "EMA9 di atas EMA20 (golden cross pendek)",
@@ -1690,7 +1690,7 @@
      "confidence": 0.85,
      "atr_pct": 0.034753,
      "rs_60": 0.15986,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas EMA20 (tren pendek naik)",
       "EMA9 di atas EMA20 (golden cross pendek)",
@@ -1796,7 +1796,7 @@
      "confidence": 0.85,
      "atr_pct": 0.040299,
      "rs_60": 0.296687,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas EMA20 (tren pendek naik)",
       "EMA9 di atas EMA20 (golden cross pendek)",
@@ -1902,7 +1902,7 @@
      "confidence": 0.85,
      "atr_pct": 0.032248,
      "rs_60": 0.046318,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas EMA20 (tren pendek naik)",
       "EMA9 di atas EMA20 (golden cross pendek)",
@@ -2008,7 +2008,7 @@
      "confidence": 0.85,
      "atr_pct": 0.028709,
      "rs_60": 0.056943,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas EMA20 (tren pendek naik)",
       "EMA9 di atas EMA20 (golden cross pendek)",
@@ -2114,7 +2114,7 @@
      "confidence": 0.85,
      "atr_pct": 0.037259,
      "rs_60": -0.016905,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas EMA20 (tren pendek naik)",
       "EMA9 di atas EMA20 (golden cross pendek)",
@@ -2220,7 +2220,7 @@
      "confidence": 0.85,
      "atr_pct": 0.040627,
      "rs_60": 0.143094,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas EMA20 (tren pendek naik)",
       "EMA9 di atas EMA20 (golden cross pendek)",
@@ -2326,7 +2326,7 @@
      "confidence": 0.85,
      "atr_pct": 0.050013,
      "rs_60": -0.192011,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas EMA20 (tren pendek naik)",
       "EMA9 di atas EMA20 (golden cross pendek)",
@@ -2455,7 +2455,7 @@
      "confidence": 0.74,
      "atr_pct": 0.038839,
      "rs_60": 0.250769,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -2547,7 +2547,7 @@
      "confidence": 0.62,
      "atr_pct": 0.051975,
      "rs_60": -0.178681,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -2640,7 +2640,7 @@
      "confidence": 0.59,
      "atr_pct": 0.027631,
      "rs_60": 0.230259,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -2732,7 +2732,7 @@
      "confidence": 0.59,
      "atr_pct": 0.02389,
      "rs_60": 0.010987,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -2824,7 +2824,7 @@
      "confidence": 0.59,
      "atr_pct": 0.029529,
      "rs_60": -0.003998,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -2916,7 +2916,7 @@
      "confidence": 0.59,
      "atr_pct": 0.034054,
      "rs_60": 0.011384,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -3008,7 +3008,7 @@
      "confidence": 0.535,
      "atr_pct": 0.028224,
      "rs_60": 0.121787,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -3100,7 +3100,7 @@
      "confidence": 0.49,
      "atr_pct": 0.034303,
      "rs_60": 0.069085,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -3192,7 +3192,7 @@
      "confidence": 0.49,
      "atr_pct": 0.039041,
      "rs_60": -0.032713,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -3284,7 +3284,7 @@
      "confidence": 0.49,
      "atr_pct": 0.036743,
      "rs_60": 0.158747,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -3376,7 +3376,7 @@
      "confidence": 0.49,
      "atr_pct": 0.030845,
      "rs_60": 0.068772,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -3468,7 +3468,7 @@
      "confidence": 0.49,
      "atr_pct": 0.038461,
      "rs_60": 0.172393,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -3560,7 +3560,7 @@
      "confidence": 0.49,
      "atr_pct": 0.035747,
      "rs_60": -0.012475,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -3652,7 +3652,7 @@
      "confidence": 0.49,
      "atr_pct": 0.027865,
      "rs_60": 0.183944,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -3744,7 +3744,7 @@
      "confidence": 0.49,
      "atr_pct": 0.039561,
      "rs_60": 0.076499,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -3836,7 +3836,7 @@
      "confidence": 0.49,
      "atr_pct": 0.017117,
      "rs_60": 0.052594,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -3928,7 +3928,7 @@
      "confidence": 0.49,
      "atr_pct": 0.051373,
      "rs_60": -0.237642,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -4020,7 +4020,7 @@
      "confidence": 0.47,
      "atr_pct": 0.034919,
      "rs_60": -0.039848,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -4113,7 +4113,7 @@
      "confidence": 0.4,
      "atr_pct": 0.02823,
      "rs_60": 0.204528,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -4205,7 +4205,7 @@
      "confidence": 0.4,
      "atr_pct": 0.032828,
      "rs_60": -0.010673,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -4297,7 +4297,7 @@
      "confidence": 0.4,
      "atr_pct": 0.036413,
      "rs_60": 0.116134,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -4389,7 +4389,7 @@
      "confidence": 0.4,
      "atr_pct": 0.028659,
      "rs_60": 0.19879,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -4481,7 +4481,7 @@
      "confidence": 0.385,
      "atr_pct": 0.026411,
      "rs_60": 0.162963,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -4573,7 +4573,7 @@
      "confidence": 0.385,
      "atr_pct": 0.021334,
      "rs_60": 0.179851,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -4665,7 +4665,7 @@
      "confidence": 0.385,
      "atr_pct": 0.023253,
      "rs_60": -0.052869,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -4757,7 +4757,7 @@
      "confidence": 0.385,
      "atr_pct": 0.02289,
      "rs_60": -0.006313,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -4849,7 +4849,7 @@
      "confidence": 0.385,
      "atr_pct": 0.018697,
      "rs_60": 0.200796,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -4941,7 +4941,7 @@
      "confidence": 0.385,
      "atr_pct": 0.01725,
      "rs_60": 0.113383,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -5033,7 +5033,7 @@
      "confidence": 0.385,
      "atr_pct": 0.025717,
      "rs_60": -0.028619,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -5125,7 +5125,7 @@
      "confidence": 0.385,
      "atr_pct": 0.023149,
      "rs_60": 0.175457,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -5217,7 +5217,7 @@
      "confidence": 0.385,
      "atr_pct": 0.024909,
      "rs_60": 0.007599,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -5309,7 +5309,7 @@
      "confidence": 0.385,
      "atr_pct": 0.018118,
      "rs_60": 0.119325,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -5401,7 +5401,7 @@
      "confidence": 0.385,
      "atr_pct": 0.024902,
      "rs_60": 0.023611,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -5493,7 +5493,7 @@
      "confidence": 0.385,
      "atr_pct": 0.026687,
      "rs_60": 0.087579,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -5585,7 +5585,7 @@
      "confidence": 0.385,
      "atr_pct": 0.020982,
      "rs_60": 0.088153,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -5677,7 +5677,7 @@
      "confidence": 0.385,
      "atr_pct": 0.02656,
      "rs_60": -0.02508,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -5769,7 +5769,7 @@
      "confidence": 0.385,
      "atr_pct": 0.017713,
      "rs_60": 0.119883,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -5861,7 +5861,7 @@
      "confidence": 0.385,
      "atr_pct": 0.050673,
      "rs_60": 0.302771,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -5953,7 +5953,7 @@
      "confidence": 0.385,
      "atr_pct": 0.033371,
      "rs_60": -0.081232,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -6045,7 +6045,7 @@
      "confidence": 0.385,
      "atr_pct": 0.026324,
      "rs_60": 0.19761,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -6137,7 +6137,7 @@
      "confidence": 0.385,
      "atr_pct": 0.033444,
      "rs_60": -0.053009,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -6229,7 +6229,7 @@
      "confidence": 0.385,
      "atr_pct": 0.024904,
      "rs_60": 0.096717,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -6321,7 +6321,7 @@
      "confidence": 0.385,
      "atr_pct": 0.029296,
      "rs_60": 0.124431,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -6413,7 +6413,7 @@
      "confidence": 0.385,
      "atr_pct": 0.0219,
      "rs_60": 0.192319,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -6505,7 +6505,7 @@
      "confidence": 0.385,
      "atr_pct": 0.029934,
      "rs_60": -0.055144,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -6597,7 +6597,7 @@
      "confidence": 0.385,
      "atr_pct": 0.015174,
      "rs_60": 0.168772,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -6689,7 +6689,7 @@
      "confidence": 0.385,
      "atr_pct": 0.025608,
      "rs_60": -0.012289,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -6781,7 +6781,7 @@
      "confidence": 0.385,
      "atr_pct": 0.017825,
      "rs_60": 0.193604,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -6873,7 +6873,7 @@
      "confidence": 0.385,
      "atr_pct": 0.022746,
      "rs_60": 0.081941,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -6965,7 +6965,7 @@
      "confidence": 0.385,
      "atr_pct": 0.031609,
      "rs_60": -0.076075,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -7057,7 +7057,7 @@
      "confidence": 0.385,
      "atr_pct": 0.027722,
      "rs_60": 0.085418,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -7149,7 +7149,7 @@
      "confidence": 0.385,
      "atr_pct": 0.024736,
      "rs_60": -0.053867,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -7241,7 +7241,7 @@
      "confidence": 0.385,
      "atr_pct": 0.024899,
      "rs_60": -0.053806,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -7333,7 +7333,7 @@
      "confidence": 0.385,
      "atr_pct": 0.020868,
      "rs_60": 0.100949,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -7425,7 +7425,7 @@
      "confidence": 0.385,
      "atr_pct": 0.040121,
      "rs_60": -0.088636,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -7517,7 +7517,7 @@
      "confidence": 0.385,
      "atr_pct": 0.02021,
      "rs_60": 0.171799,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -7609,7 +7609,7 @@
      "confidence": 0.385,
      "atr_pct": 0.020502,
      "rs_60": 0.09832,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -7701,7 +7701,7 @@
      "confidence": 0.385,
      "atr_pct": 0.021101,
      "rs_60": 0.155603,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -7793,7 +7793,7 @@
      "confidence": 0.385,
      "atr_pct": 0.017865,
      "rs_60": 0.198476,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -7885,7 +7885,7 @@
      "confidence": 0.385,
      "atr_pct": 0.018423,
      "rs_60": 0.133473,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -7977,7 +7977,7 @@
      "confidence": 0.385,
      "atr_pct": 0.024987,
      "rs_60": 0.056952,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -8069,7 +8069,7 @@
      "confidence": 0.385,
      "atr_pct": 0.026503,
      "rs_60": 0.014654,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -8161,7 +8161,7 @@
      "confidence": 0.385,
      "atr_pct": 0.022029,
      "rs_60": 0.204039,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -8253,7 +8253,7 @@
      "confidence": 0.385,
      "atr_pct": 0.02215,
      "rs_60": 0.090792,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -8345,7 +8345,7 @@
      "confidence": 0.385,
      "atr_pct": 0.02401,
      "rs_60": 0.105499,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -8437,7 +8437,7 @@
      "confidence": 0.385,
      "atr_pct": 0.018912,
      "rs_60": 0.174573,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -8529,7 +8529,7 @@
      "confidence": 0.385,
      "atr_pct": 0.023443,
      "rs_60": 0.076312,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -8621,7 +8621,7 @@
      "confidence": 0.385,
      "atr_pct": 0.036692,
      "rs_60": 0.079645,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -8713,7 +8713,7 @@
      "confidence": 0.385,
      "atr_pct": 0.02822,
      "rs_60": -0.017513,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -8805,7 +8805,7 @@
      "confidence": 0.385,
      "atr_pct": 0.021862,
      "rs_60": 0.057393,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -8897,7 +8897,7 @@
      "confidence": 0.385,
      "atr_pct": 0.026692,
      "rs_60": -0.047859,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -8989,7 +8989,7 @@
      "confidence": 0.385,
      "atr_pct": 0.028334,
      "rs_60": -0.061318,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -9081,7 +9081,7 @@
      "confidence": 0.385,
      "atr_pct": 0.020657,
      "rs_60": 0.108877,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -9173,7 +9173,7 @@
      "confidence": 0.385,
      "atr_pct": 0.029547,
      "rs_60": -0.026318,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -9265,7 +9265,7 @@
      "confidence": 0.385,
      "atr_pct": 0.031394,
      "rs_60": 0.071926,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -9357,7 +9357,7 @@
      "confidence": 0.385,
      "atr_pct": 0.031284,
      "rs_60": 0.079287,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -9449,7 +9449,7 @@
      "confidence": 0.385,
      "atr_pct": 0.031033,
      "rs_60": 0.127157,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -9541,7 +9541,7 @@
      "confidence": 0.385,
      "atr_pct": 0.042369,
      "rs_60": 0.08229,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -9633,7 +9633,7 @@
      "confidence": 0.385,
      "atr_pct": 0.017379,
      "rs_60": 0.136126,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -9725,7 +9725,7 @@
      "confidence": 0.385,
      "atr_pct": 0.026594,
      "rs_60": 0.310993,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -9817,7 +9817,7 @@
      "confidence": 0.385,
      "atr_pct": 0.040675,
      "rs_60": 0.012966,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -9909,7 +9909,7 @@
      "confidence": 0.385,
      "atr_pct": 0.038298,
      "rs_60": -0.028449,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -10001,7 +10001,7 @@
      "confidence": 0.385,
      "atr_pct": 0.016806,
      "rs_60": 0.172263,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -10093,7 +10093,7 @@
      "confidence": 0.385,
      "atr_pct": 0.028531,
      "rs_60": -0.085209,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -10185,7 +10185,7 @@
      "confidence": 0.385,
      "atr_pct": 0.02587,
      "rs_60": -0.045479,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -10277,7 +10277,7 @@
      "confidence": 0.385,
      "atr_pct": 0.024831,
      "rs_60": 0.012226,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -10369,7 +10369,7 @@
      "confidence": 0.385,
      "atr_pct": 0.034658,
      "rs_60": -0.067732,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -10461,7 +10461,7 @@
      "confidence": 0.385,
      "atr_pct": 0.03907,
      "rs_60": -0.075874,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -10553,7 +10553,7 @@
      "confidence": 0.385,
      "atr_pct": 0.050442,
      "rs_60": 0.093259,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -10645,7 +10645,7 @@
      "confidence": 0.385,
      "atr_pct": 0.019989,
      "rs_60": 0.072896,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -10737,7 +10737,7 @@
      "confidence": 0.385,
      "atr_pct": 0.03182,
      "rs_60": 0.040195,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -10829,7 +10829,7 @@
      "confidence": 0.385,
      "atr_pct": 0.025941,
      "rs_60": -0.026088,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -10921,7 +10921,7 @@
      "confidence": 0.385,
      "atr_pct": 0.025961,
      "rs_60": 0.219511,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -11013,7 +11013,7 @@
      "confidence": 0.385,
      "atr_pct": 0.019654,
      "rs_60": 0.066824,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -11105,7 +11105,7 @@
      "confidence": 0.385,
      "atr_pct": 0.019863,
      "rs_60": 0.115567,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -11197,7 +11197,7 @@
      "confidence": 0.385,
      "atr_pct": 0.018001,
      "rs_60": 0.136478,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -11289,7 +11289,7 @@
      "confidence": 0.385,
      "atr_pct": 0.025967,
      "rs_60": 0.010031,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -11381,7 +11381,7 @@
      "confidence": 0.385,
      "atr_pct": 0.031329,
      "rs_60": -0.033996,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -11473,7 +11473,7 @@
      "confidence": 0.385,
      "atr_pct": 0.046278,
      "rs_60": -0.050996,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -11565,7 +11565,7 @@
      "confidence": 0.385,
      "atr_pct": 0.027146,
      "rs_60": -0.06842,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -11657,7 +11657,7 @@
      "confidence": 0.385,
      "atr_pct": 0.031038,
      "rs_60": 0.063013,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -11749,7 +11749,7 @@
      "confidence": 0.385,
      "atr_pct": 0.017031,
      "rs_60": 0.097577,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -11841,7 +11841,7 @@
      "confidence": 0.385,
      "atr_pct": 0.019761,
      "rs_60": 0.140677,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -11933,7 +11933,7 @@
      "confidence": 0.385,
      "atr_pct": 0.020112,
      "rs_60": 0.155341,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -12025,7 +12025,7 @@
      "confidence": 0.385,
      "atr_pct": 0.031342,
      "rs_60": -0.085908,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -12117,7 +12117,7 @@
      "confidence": 0.385,
      "atr_pct": 0.02501,
      "rs_60": 0.114152,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -12209,7 +12209,7 @@
      "confidence": 0.385,
      "atr_pct": 0.015954,
      "rs_60": 0.098205,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -12301,7 +12301,7 @@
      "confidence": 0.385,
      "atr_pct": 0.042385,
      "rs_60": 0.099107,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -12393,7 +12393,7 @@
      "confidence": 0.385,
      "atr_pct": 0.028827,
      "rs_60": 0.129456,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -12485,7 +12485,7 @@
      "confidence": 0.385,
      "atr_pct": 0.017071,
      "rs_60": 0.084369,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -12577,7 +12577,7 @@
      "confidence": 0.385,
      "atr_pct": 0.026658,
      "rs_60": -0.103855,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -12669,7 +12669,7 @@
      "confidence": 0.385,
      "atr_pct": 0.033197,
      "rs_60": -0.029078,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -12761,7 +12761,7 @@
      "confidence": 0.385,
      "atr_pct": 0.015848,
      "rs_60": 0.042892,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -12853,7 +12853,7 @@
      "confidence": 0.385,
      "atr_pct": 0.039641,
      "rs_60": 0.044003,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -12945,7 +12945,7 @@
      "confidence": 0.385,
      "atr_pct": 0.019171,
      "rs_60": 0.146795,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -13037,7 +13037,7 @@
      "confidence": 0.385,
      "atr_pct": 0.036998,
      "rs_60": -0.101017,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -13129,7 +13129,7 @@
      "confidence": 0.385,
      "atr_pct": 0.02538,
      "rs_60": -0.067356,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -13221,7 +13221,7 @@
      "confidence": 0.385,
      "atr_pct": 0.028043,
      "rs_60": -0.045254,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -13313,7 +13313,7 @@
      "confidence": 0.385,
      "atr_pct": 0.041163,
      "rs_60": -0.119022,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -13405,7 +13405,7 @@
      "confidence": 0.385,
      "atr_pct": 0.026678,
      "rs_60": -0.021542,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -13497,7 +13497,7 @@
      "confidence": 0.385,
      "atr_pct": 0.033892,
      "rs_60": 0.192893,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -13589,7 +13589,7 @@
      "confidence": 0.385,
      "atr_pct": 0.030408,
      "rs_60": -0.085975,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -13681,7 +13681,7 @@
      "confidence": 0.385,
      "atr_pct": 0.018574,
      "rs_60": 0.116461,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -13773,7 +13773,7 @@
      "confidence": 0.385,
      "atr_pct": 0.02592,
      "rs_60": -0.067812,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -13865,7 +13865,7 @@
      "confidence": 0.385,
      "atr_pct": 0.035016,
      "rs_60": -0.006325,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -13957,7 +13957,7 @@
      "confidence": 0.385,
      "atr_pct": 0.025449,
      "rs_60": -0.000625,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -14049,7 +14049,7 @@
      "confidence": 0.385,
      "atr_pct": 0.026,
      "rs_60": 0.020297,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -14141,7 +14141,7 @@
      "confidence": 0.385,
      "atr_pct": 0.017355,
      "rs_60": 0.153442,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -14233,7 +14233,7 @@
      "confidence": 0.385,
      "atr_pct": 0.036739,
      "rs_60": 0.131725,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -14325,7 +14325,7 @@
      "confidence": 0.385,
      "atr_pct": 0.022379,
      "rs_60": -0.010031,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -14417,7 +14417,7 @@
      "confidence": 0.385,
      "atr_pct": 0.028288,
      "rs_60": 0.105593,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -14509,7 +14509,7 @@
      "confidence": 0.385,
      "atr_pct": 0.022761,
      "rs_60": 0.124263,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -14601,7 +14601,7 @@
      "confidence": 0.385,
      "atr_pct": 0.024662,
      "rs_60": 0.15773,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -14693,7 +14693,7 @@
      "confidence": 0.385,
      "atr_pct": 0.016698,
      "rs_60": 0.153082,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -14785,7 +14785,7 @@
      "confidence": 0.385,
      "atr_pct": 0.033421,
      "rs_60": 0.022699,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -14877,7 +14877,7 @@
      "confidence": 0.385,
      "atr_pct": 0.034781,
      "rs_60": -0.039977,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -14969,7 +14969,7 @@
      "confidence": 0.385,
      "atr_pct": 0.034486,
      "rs_60": -0.038218,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -15061,7 +15061,7 @@
      "confidence": 0.385,
      "atr_pct": 0.032174,
      "rs_60": -0.003128,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -15153,7 +15153,7 @@
      "confidence": 0.385,
      "atr_pct": 0.039392,
      "rs_60": -0.125698,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -15245,7 +15245,7 @@
      "confidence": 0.385,
      "atr_pct": 0.046914,
      "rs_60": -0.116108,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -15337,7 +15337,7 @@
      "confidence": 0.385,
      "atr_pct": 0.022112,
      "rs_60": 0.222568,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -15429,7 +15429,7 @@
      "confidence": 0.385,
      "atr_pct": 0.03019,
      "rs_60": 0.177072,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -15521,7 +15521,7 @@
      "confidence": 0.385,
      "atr_pct": 0.035323,
      "rs_60": 0.15088,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -15613,7 +15613,7 @@
      "confidence": 0.385,
      "atr_pct": 0.020024,
      "rs_60": 0.188294,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -15705,7 +15705,7 @@
      "confidence": 0.385,
      "atr_pct": 0.02145,
      "rs_60": 0.111991,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -15797,7 +15797,7 @@
      "confidence": 0.385,
      "atr_pct": 0.039437,
      "rs_60": 0.010827,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -15889,7 +15889,7 @@
      "confidence": 0.385,
      "atr_pct": 0.030776,
      "rs_60": 0.088498,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -15981,7 +15981,7 @@
      "confidence": 0.385,
      "atr_pct": 0.022761,
      "rs_60": 0.068832,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -16073,7 +16073,7 @@
      "confidence": 0.385,
      "atr_pct": 0.031378,
      "rs_60": 0.101873,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -16165,7 +16165,7 @@
      "confidence": 0.385,
      "atr_pct": 0.022245,
      "rs_60": 0.137876,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -16257,7 +16257,7 @@
      "confidence": 0.385,
      "atr_pct": 0.030365,
      "rs_60": 0.098043,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -16349,7 +16349,7 @@
      "confidence": 0.385,
      "atr_pct": 0.045481,
      "rs_60": -0.041316,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -16441,7 +16441,7 @@
      "confidence": 0.385,
      "atr_pct": 0.042524,
      "rs_60": 0.163742,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -16533,7 +16533,7 @@
      "confidence": 0.385,
      "atr_pct": 0.038116,
      "rs_60": 0.078932,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -16625,7 +16625,7 @@
      "confidence": 0.385,
      "atr_pct": 0.028804,
      "rs_60": 0.279971,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -16717,7 +16717,7 @@
      "confidence": 0.385,
      "atr_pct": 0.034487,
      "rs_60": 0.042534,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -16809,7 +16809,7 @@
      "confidence": 0.385,
      "atr_pct": 0.035556,
      "rs_60": -0.000643,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -16901,7 +16901,7 @@
      "confidence": 0.385,
      "atr_pct": 0.038478,
      "rs_60": 0.012907,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -17003,7 +17003,7 @@
      "confidence": 1.0,
      "atr_pct": 0.05076,
      "rs_60": 0.367187,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA50",
       "SMA50 > SMA100 & SMA50 menanjak (uptrend menengah)",
@@ -17109,7 +17109,7 @@
      "confidence": 1.0,
      "atr_pct": 0.034106,
      "rs_60": 0.307559,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA50",
       "SMA50 > SMA100 & SMA50 menanjak (uptrend menengah)",
@@ -17215,7 +17215,7 @@
      "confidence": 1.0,
      "atr_pct": 0.052539,
      "rs_60": 0.647568,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA50",
       "SMA50 > SMA100 & SMA50 menanjak (uptrend menengah)",
@@ -17321,7 +17321,7 @@
      "confidence": 1.0,
      "atr_pct": 0.03298,
      "rs_60": 0.262585,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA50",
       "SMA50 > SMA100 & SMA50 menanjak (uptrend menengah)",
@@ -17427,7 +17427,7 @@
      "confidence": 1.0,
      "atr_pct": 0.031432,
      "rs_60": 0.261886,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA50",
       "SMA50 > SMA100 & SMA50 menanjak (uptrend menengah)",
@@ -17533,7 +17533,7 @@
      "confidence": 0.962,
      "atr_pct": 0.01684,
      "rs_60": 0.163339,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA50",
       "SMA50 > SMA100 & SMA50 menanjak (uptrend menengah)",
@@ -17639,7 +17639,7 @@
      "confidence": 0.85,
      "atr_pct": 0.019019,
      "rs_60": 0.230894,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA50",
       "SMA50 > SMA100 & SMA50 menanjak (uptrend menengah)",
@@ -17745,7 +17745,7 @@
      "confidence": 0.85,
      "atr_pct": 0.01936,
      "rs_60": 0.213583,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA50",
       "SMA50 > SMA100 & SMA50 menanjak (uptrend menengah)",
@@ -17851,7 +17851,7 @@
      "confidence": 0.85,
      "atr_pct": 0.015903,
      "rs_60": 0.242227,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA50",
       "SMA50 > SMA100 & SMA50 menanjak (uptrend menengah)",
@@ -17957,7 +17957,7 @@
      "confidence": 0.85,
      "atr_pct": 0.021761,
      "rs_60": 0.292041,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA50",
       "SMA50 > SMA100 & SMA50 menanjak (uptrend menengah)",
@@ -18063,7 +18063,7 @@
      "confidence": 0.85,
      "atr_pct": 0.018282,
      "rs_60": 0.249668,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA50",
       "SMA50 > SMA100 & SMA50 menanjak (uptrend menengah)",
@@ -18169,7 +18169,7 @@
      "confidence": 0.85,
      "atr_pct": 0.023231,
      "rs_60": 0.207433,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA50",
       "SMA50 > SMA100 & SMA50 menanjak (uptrend menengah)",
@@ -18275,7 +18275,7 @@
      "confidence": 0.85,
      "atr_pct": 0.025526,
      "rs_60": 0.359109,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA50",
       "SMA50 > SMA100 & SMA50 menanjak (uptrend menengah)",
@@ -18381,7 +18381,7 @@
      "confidence": 0.85,
      "atr_pct": 0.080689,
      "rs_60": 0.286131,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA50",
       "SMA50 > SMA100 & SMA50 menanjak (uptrend menengah)",
@@ -18487,7 +18487,7 @@
      "confidence": 0.85,
      "atr_pct": 0.024021,
      "rs_60": 0.264233,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA50",
       "SMA50 > SMA100 & SMA50 menanjak (uptrend menengah)",
@@ -18616,7 +18616,7 @@
      "confidence": 1.0,
      "atr_pct": 0.04819,
      "rs_60": -0.283385,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -18706,7 +18706,7 @@
      "confidence": 1.0,
      "atr_pct": 0.026658,
      "rs_60": -0.103855,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -18796,7 +18796,7 @@
      "confidence": 1.0,
      "atr_pct": 0.036998,
      "rs_60": -0.101017,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -18886,7 +18886,7 @@
      "confidence": 1.0,
      "atr_pct": 0.039392,
      "rs_60": -0.125698,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -18976,7 +18976,7 @@
      "confidence": 1.0,
      "atr_pct": 0.046914,
      "rs_60": -0.116108,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -19066,7 +19066,7 @@
      "confidence": 1.0,
      "atr_pct": 0.051975,
      "rs_60": -0.178681,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -19156,7 +19156,7 @@
      "confidence": 1.0,
      "atr_pct": 0.039406,
      "rs_60": -0.181377,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -19246,7 +19246,7 @@
      "confidence": 1.0,
      "atr_pct": 0.027677,
      "rs_60": -0.107071,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -19336,7 +19336,7 @@
      "confidence": 0.98,
      "atr_pct": 0.023626,
      "rs_60": -0.091704,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -19426,7 +19426,7 @@
      "confidence": 0.973,
      "atr_pct": 0.040121,
      "rs_60": -0.088636,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -19516,7 +19516,7 @@
      "confidence": 0.966,
      "atr_pct": 0.030408,
      "rs_60": -0.085975,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -19606,7 +19606,7 @@
      "confidence": 0.954,
      "atr_pct": 0.033371,
      "rs_60": -0.081232,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -19696,7 +19696,7 @@
      "confidence": 0.941,
      "atr_pct": 0.03907,
      "rs_60": -0.075874,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -19786,7 +19786,7 @@
      "confidence": 0.922,
      "atr_pct": 0.027146,
      "rs_60": -0.06842,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -19876,7 +19876,7 @@
      "confidence": 0.92,
      "atr_pct": 0.034658,
      "rs_60": -0.067732,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -19966,7 +19966,7 @@
      "confidence": 0.92,
      "atr_pct": 0.02592,
      "rs_60": -0.067812,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -20056,7 +20056,7 @@
      "confidence": 0.919,
      "atr_pct": 0.02538,
      "rs_60": -0.067356,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -20146,7 +20146,7 @@
      "confidence": 0.904,
      "atr_pct": 0.028334,
      "rs_60": -0.061318,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -20236,7 +20236,7 @@
      "confidence": 0.9,
      "atr_pct": 0.031254,
      "rs_60": -0.135333,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -20326,7 +20326,7 @@
      "confidence": 0.9,
      "atr_pct": 0.041163,
      "rs_60": -0.119022,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -20416,7 +20416,7 @@
      "confidence": 0.886,
      "atr_pct": 0.024736,
      "rs_60": -0.053867,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -20506,7 +20506,7 @@
      "confidence": 0.885,
      "atr_pct": 0.024899,
      "rs_60": -0.053806,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -20596,7 +20596,7 @@
      "confidence": 0.883,
      "atr_pct": 0.033444,
      "rs_60": -0.053009,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -20686,7 +20686,7 @@
      "confidence": 0.866,
      "atr_pct": 0.031342,
      "rs_60": -0.085908,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -20776,7 +20776,7 @@
      "confidence": 0.865,
      "atr_pct": 0.02587,
      "rs_60": -0.045479,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -20866,7 +20866,7 @@
      "confidence": 0.864,
      "atr_pct": 0.028531,
      "rs_60": -0.085209,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -20956,7 +20956,7 @@
      "confidence": 0.864,
      "atr_pct": 0.028043,
      "rs_60": -0.045254,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -21046,7 +21046,7 @@
      "confidence": 0.85,
      "atr_pct": 0.052248,
      "rs_60": -0.369599,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -21136,7 +21136,7 @@
      "confidence": 0.85,
      "atr_pct": 0.030286,
      "rs_60": -0.115844,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -21226,7 +21226,7 @@
      "confidence": 0.85,
      "atr_pct": 0.026135,
      "rs_60": -0.189082,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -21316,7 +21316,7 @@
      "confidence": 0.85,
      "atr_pct": 0.042803,
      "rs_60": -0.163491,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -21406,7 +21406,7 @@
      "confidence": 0.85,
      "atr_pct": 0.051373,
      "rs_60": -0.237642,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -21496,7 +21496,7 @@
      "confidence": 0.846,
      "atr_pct": 0.034486,
      "rs_60": -0.038218,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -21586,7 +21586,7 @@
      "confidence": 0.841,
      "atr_pct": 0.031609,
      "rs_60": -0.076075,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -21676,7 +21676,7 @@
      "confidence": 0.837,
      "atr_pct": 0.027962,
      "rs_60": -0.094583,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -21766,7 +21766,7 @@
      "confidence": 0.836,
      "atr_pct": 0.031329,
      "rs_60": -0.033996,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -21856,7 +21856,7 @@
      "confidence": 0.816,
      "atr_pct": 0.025941,
      "rs_60": -0.026088,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -21946,7 +21946,7 @@
      "confidence": 0.791,
      "atr_pct": 0.033064,
      "rs_60": -0.055917,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -22036,7 +22036,7 @@
      "confidence": 0.789,
      "atr_pct": 0.029934,
      "rs_60": -0.055144,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -22126,7 +22126,7 @@
      "confidence": 0.783,
      "atr_pct": 0.023253,
      "rs_60": -0.052869,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -22216,7 +22216,7 @@
      "confidence": 0.778,
      "atr_pct": 0.046278,
      "rs_60": -0.050996,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -22306,7 +22306,7 @@
      "confidence": 0.771,
      "atr_pct": 0.026692,
      "rs_60": -0.047859,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -22396,7 +22396,7 @@
      "confidence": 0.759,
      "atr_pct": 0.032174,
      "rs_60": -0.003128,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -22486,7 +22486,7 @@
      "confidence": 0.753,
      "atr_pct": 0.035556,
      "rs_60": -0.000643,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -22576,7 +22576,7 @@
      "confidence": 0.75,
      "atr_pct": 0.064841,
      "rs_60": -0.319655,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -22666,7 +22666,7 @@
      "confidence": 0.75,
      "atr_pct": 0.023231,
      "rs_60": -0.116314,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -22756,7 +22756,7 @@
      "confidence": 0.75,
      "atr_pct": 0.067952,
      "rs_60": -0.467785,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -22846,7 +22846,7 @@
      "confidence": 0.75,
      "atr_pct": 0.0666,
      "rs_60": -0.292944,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -22936,7 +22936,7 @@
      "confidence": 0.75,
      "atr_pct": 0.071186,
      "rs_60": -0.341761,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -23026,7 +23026,7 @@
      "confidence": 0.75,
      "atr_pct": 0.027476,
      "rs_60": -0.120535,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -23116,7 +23116,7 @@
      "confidence": 0.75,
      "atr_pct": 0.107724,
      "rs_60": -0.535766,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -23206,7 +23206,7 @@
      "confidence": 0.75,
      "atr_pct": 0.043116,
      "rs_60": -0.234921,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -23296,7 +23296,7 @@
      "confidence": 0.75,
      "atr_pct": 0.030551,
      "rs_60": -0.106476,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -23386,7 +23386,7 @@
      "confidence": 0.75,
      "atr_pct": 0.075322,
      "rs_60": -0.452802,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -23476,7 +23476,7 @@
      "confidence": 0.75,
      "atr_pct": 0.030735,
      "rs_60": -0.140454,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -23566,7 +23566,7 @@
      "confidence": 0.75,
      "atr_pct": 0.042183,
      "rs_60": -0.242203,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -23656,7 +23656,7 @@
      "confidence": 0.748,
      "atr_pct": 0.030055,
      "rs_60": -0.03877,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -23746,7 +23746,7 @@
      "confidence": 0.718,
      "atr_pct": 0.034904,
      "rs_60": -0.026746,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -23836,7 +23836,7 @@
      "confidence": 0.717,
      "atr_pct": 0.029547,
      "rs_60": -0.026318,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -23926,7 +23926,7 @@
      "confidence": 0.716,
      "atr_pct": 0.027936,
      "rs_60": -0.086035,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -24016,7 +24016,7 @@
      "confidence": 0.712,
      "atr_pct": 0.039179,
      "rs_60": -0.024597,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -24106,7 +24106,7 @@
      "confidence": 0.704,
      "atr_pct": 0.045481,
      "rs_60": -0.041316,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "ADX 25: tren turun kuat",
@@ -24196,7 +24196,7 @@
      "confidence": 0.683,
      "atr_pct": 0.039041,
      "rs_60": -0.032713,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -24286,7 +24286,7 @@
      "confidence": 0.682,
      "atr_pct": 0.025608,
      "rs_60": -0.012289,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -24376,7 +24376,7 @@
      "confidence": 0.676,
      "atr_pct": 0.022379,
      "rs_60": -0.010031,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -24466,7 +24466,7 @@
      "confidence": 0.672,
      "atr_pct": 0.038298,
      "rs_60": -0.028449,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "ADX 38: tren turun kuat",
@@ -24556,7 +24556,7 @@
      "confidence": 0.671,
      "atr_pct": 0.037804,
      "rs_60": -0.068175,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -24646,7 +24646,7 @@
      "confidence": 0.667,
      "atr_pct": 0.029022,
      "rs_60": -0.066557,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -24736,7 +24736,7 @@
      "confidence": 0.664,
      "atr_pct": 0.02656,
      "rs_60": -0.02508,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "ADX 23: tren turun kuat",
@@ -24826,7 +24826,7 @@
      "confidence": 0.652,
      "atr_pct": 0.025449,
      "rs_60": -0.000625,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -24916,7 +24916,7 @@
      "confidence": 0.65,
      "atr_pct": 0.038249,
      "rs_60": -0.239693,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -25008,7 +25008,7 @@
      "confidence": 0.65,
      "atr_pct": 0.027675,
      "rs_60": 0.000481,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -25100,7 +25100,7 @@
      "confidence": 0.65,
      "atr_pct": 0.034018,
      "rs_60": -0.113718,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -25192,7 +25192,7 @@
      "confidence": 0.645,
      "atr_pct": 0.02822,
      "rs_60": -0.017513,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "ADX 24: tren turun kuat",
@@ -25282,7 +25282,7 @@
      "confidence": 0.644,
      "atr_pct": 0.015848,
      "rs_60": 0.042892,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -25374,7 +25374,7 @@
      "confidence": 0.626,
      "atr_pct": 0.025967,
      "rs_60": 0.010031,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -25466,7 +25466,7 @@
      "confidence": 0.621,
      "atr_pct": 0.029501,
      "rs_60": -0.048024,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -25556,7 +25556,7 @@
      "confidence": 0.619,
      "atr_pct": 0.048907,
      "rs_60": -0.087288,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -25648,7 +25648,7 @@
      "confidence": 0.617,
      "atr_pct": 0.02289,
      "rs_60": -0.006313,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "ADX 21: tren turun kuat",
@@ -25738,7 +25738,7 @@
      "confidence": 0.617,
      "atr_pct": 0.035016,
      "rs_60": -0.006325,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "ADX 35: tren turun kuat",
@@ -25828,7 +25828,7 @@
      "confidence": 0.61,
      "atr_pct": 0.031812,
      "rs_60": -0.043499,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -25918,7 +25918,7 @@
      "confidence": 0.601,
      "atr_pct": 0.034781,
      "rs_60": -0.039977,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -26008,7 +26008,7 @@
      "confidence": 0.601,
      "atr_pct": 0.031465,
      "rs_60": -0.039891,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -26098,7 +26098,7 @@
      "confidence": 0.574,
      "atr_pct": 0.033197,
      "rs_60": -0.029078,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -26188,7 +26188,7 @@
      "confidence": 0.555,
      "atr_pct": 0.02438,
      "rs_60": -0.021743,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -26265,6 +26265,96 @@
      ]
     },
     {
+     "ticker": "HUBB",
+     "code": "HUBB",
+     "name": "Hubbell Incorporated",
+     "sector": "Industrials",
+     "horizon": "medium",
+     "price": 432.309998,
+     "chg_1d": -0.017723,
+     "mcap": 22841113851.858215,
+     "score": -55.0,
+     "signal": "SELL",
+     "confidence": 0.55,
+     "atr_pct": 0.030703,
+     "rs_60": -0.020892,
+     "date": "2026-12-22",
+     "reasons": [
+      "Harga di bawah SMA50",
+      "Struktur MA menengah melemah",
+      "ADX 21: tren turun kuat"
+     ],
+     "risks": [],
+     "action": "Kurangi 50% posisi",
+     "sell_portion": 0.5,
+     "sell_zone_low": 432.31,
+     "sell_zone_high": 438.94,
+     "breakdown_level": 405.39,
+     "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
+     "spark": [
+      457.48,
+      452.01,
+      465.34,
+      473.85,
+      478.97,
+      483.71,
+      473.74,
+      473.74,
+      472.45,
+      472.39,
+      476.26,
+      471.71,
+      463.08,
+      459.49,
+      463.29,
+      457.71,
+      459.15,
+      444.24,
+      446.53,
+      457.79,
+      432.76,
+      435.8,
+      436.7,
+      420.96,
+      432.22,
+      447.7,
+      436.73,
+      417.32,
+      427.95,
+      440.02,
+      436.26,
+      441.93,
+      436.45,
+      435.45,
+      422.94,
+      423.33,
+      424.98,
+      417.27,
+      402.25,
+      433.2,
+      420.62,
+      427.24,
+      432.49,
+      438.21,
+      449.47,
+      448.74,
+      454.92,
+      442.85,
+      437.33,
+      433.18,
+      442.48,
+      418.48,
+      429.44,
+      423.76,
+      411.92,
+      420.43,
+      428.01,
+      435.4,
+      440.11,
+      432.31
+     ]
+    },
+    {
      "ticker": "UNH",
      "code": "UNH",
      "name": "UnitedHealth Group Incorporated",
@@ -26278,7 +26368,7 @@
      "confidence": 0.544,
      "atr_pct": 0.032096,
      "rs_60": -0.017095,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -26368,7 +26458,7 @@
      "confidence": 0.537,
      "atr_pct": 0.035227,
      "rs_60": -0.014503,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -26458,7 +26548,7 @@
      "confidence": 0.522,
      "atr_pct": 0.027334,
      "rs_60": -0.008434,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -26548,7 +26638,7 @@
      "confidence": 0.505,
      "atr_pct": 0.026678,
      "rs_60": -0.021542,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "MACD di bawah sinyal & di bawah nol",
@@ -26638,7 +26728,7 @@
      "confidence": 0.501,
      "atr_pct": 0.02957,
      "rs_60": 7e-05,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -26730,7 +26820,7 @@
      "confidence": 0.5,
      "atr_pct": 0.035658,
      "rs_60": -0.10475,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -26822,7 +26912,7 @@
      "confidence": 0.5,
      "atr_pct": 0.035131,
      "rs_60": -0.110299,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -26914,7 +27004,7 @@
      "confidence": 0.5,
      "atr_pct": 0.07535,
      "rs_60": -0.316329,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -27006,7 +27096,7 @@
      "confidence": 0.5,
      "atr_pct": 0.062701,
      "rs_60": -0.165442,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -27098,7 +27188,7 @@
      "confidence": 0.5,
      "atr_pct": 0.050096,
      "rs_60": -0.12685,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -27190,7 +27280,7 @@
      "confidence": 0.5,
      "atr_pct": 0.068683,
      "rs_60": -0.28123,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -27282,7 +27372,7 @@
      "confidence": 0.5,
      "atr_pct": 0.040441,
      "rs_60": -0.180698,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -27374,7 +27464,7 @@
      "confidence": 0.5,
      "atr_pct": 0.058374,
      "rs_60": -0.24097,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -27466,7 +27556,7 @@
      "confidence": 0.5,
      "atr_pct": 0.064616,
      "rs_60": -0.178457,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -27558,7 +27648,7 @@
      "confidence": 0.5,
      "atr_pct": 0.062404,
      "rs_60": -0.187739,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -27650,7 +27740,7 @@
      "confidence": 0.5,
      "atr_pct": 0.06054,
      "rs_60": -0.176362,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -27742,7 +27832,7 @@
      "confidence": 0.5,
      "atr_pct": 0.07206,
      "rs_60": -0.335438,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -27834,7 +27924,7 @@
      "confidence": 0.5,
      "atr_pct": 0.052737,
      "rs_60": -0.117121,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -27926,7 +28016,7 @@
      "confidence": 0.497,
      "atr_pct": 0.033412,
      "rs_60": -0.058592,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "ADX 27: tren turun kuat",
@@ -28016,7 +28106,7 @@
      "confidence": 0.482,
      "atr_pct": 0.035747,
      "rs_60": -0.012475,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "ADX 20: tren turun kuat",
@@ -28108,7 +28198,7 @@
      "confidence": 0.474,
      "atr_pct": 0.039437,
      "rs_60": 0.010827,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "ADX 26: tren turun kuat",
@@ -28200,7 +28290,7 @@
      "confidence": 0.47,
      "atr_pct": 0.024831,
      "rs_60": 0.012226,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -28292,7 +28382,7 @@
      "confidence": 0.469,
      "atr_pct": 0.038478,
      "rs_60": 0.012907,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -28384,7 +28474,7 @@
      "confidence": 0.468,
      "atr_pct": 0.040675,
      "rs_60": 0.012966,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -28476,7 +28566,7 @@
      "confidence": 0.464,
      "atr_pct": 0.026503,
      "rs_60": 0.014654,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "ADX 28: tren turun kuat",
@@ -28568,7 +28658,7 @@
      "confidence": 0.461,
      "atr_pct": 0.029529,
      "rs_60": -0.003998,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "MACD di bawah sinyal & di bawah nol",
@@ -28658,7 +28748,7 @@
      "confidence": 0.447,
      "atr_pct": 0.034529,
      "rs_60": 0.021496,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -28750,7 +28840,7 @@
      "confidence": 0.444,
      "atr_pct": 0.033421,
      "rs_60": 0.022699,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -28842,7 +28932,7 @@
      "confidence": 0.442,
      "atr_pct": 0.024902,
      "rs_60": 0.023611,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -28934,7 +29024,7 @@
      "confidence": 0.434,
      "atr_pct": 0.019654,
      "rs_60": 0.066824,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "ADX 25: tren turun kuat",
@@ -29027,7 +29117,7 @@
      "confidence": 0.431,
      "atr_pct": 0.023038,
      "rs_60": 0.027837,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "ADX 24: tren turun kuat",
@@ -29119,7 +29209,7 @@
      "confidence": 0.425,
      "atr_pct": 0.033527,
      "rs_60": 0.030308,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -29211,7 +29301,7 @@
      "confidence": 0.422,
      "atr_pct": 0.025717,
      "rs_60": -0.028619,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "MACD di bawah sinyal & di bawah nol",
@@ -29301,7 +29391,7 @@
      "confidence": 0.422,
      "atr_pct": 0.034054,
      "rs_60": 0.011384,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "MACD di bawah sinyal & di bawah nol",
@@ -29393,7 +29483,7 @@
      "confidence": 0.42,
      "atr_pct": 0.030709,
      "rs_60": 0.032173,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -29485,7 +29575,7 @@
      "confidence": 0.414,
      "atr_pct": 0.038585,
      "rs_60": -0.025344,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "ADX 25: tren turun kuat",
@@ -29575,7 +29665,7 @@
      "confidence": 0.411,
      "atr_pct": 0.036281,
      "rs_60": -0.023985,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -29665,7 +29755,7 @@
      "confidence": 0.404,
      "atr_pct": 0.026934,
      "rs_60": 0.038596,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -29757,7 +29847,7 @@
      "confidence": 0.401,
      "atr_pct": 0.034919,
      "rs_60": -0.039848,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "MACD di bawah sinyal & di bawah nol",
@@ -29849,7 +29939,7 @@
      "confidence": 0.4,
      "atr_pct": 0.026,
      "rs_60": 0.020297,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "ADX 21: tren turun kuat",
@@ -29942,7 +30032,7 @@
      "confidence": 0.395,
      "atr_pct": 0.034487,
      "rs_60": 0.042534,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "ADX 33: tren turun kuat",
@@ -30034,7 +30124,7 @@
      "confidence": 0.379,
      "atr_pct": 0.037054,
      "rs_60": 0.008895,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -30127,7 +30217,7 @@
      "confidence": 0.378,
      "atr_pct": 0.032828,
      "rs_60": -0.010673,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "MACD di bawah sinyal & di bawah nol",
@@ -30217,7 +30307,7 @@
      "confidence": 0.356,
      "atr_pct": 0.040064,
      "rs_60": 0.058056,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -30310,7 +30400,7 @@
      "confidence": 0.355,
      "atr_pct": 0.021968,
      "rs_60": 0.058429,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "ADX 22: tren turun kuat",
@@ -30403,7 +30493,7 @@
      "confidence": 0.355,
      "atr_pct": 0.051529,
      "rs_60": -0.061465,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Momentum 3 bulan -11.2%",
@@ -30493,7 +30583,7 @@
      "confidence": 0.354,
      "atr_pct": 0.04105,
      "rs_60": -0.041142,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -30585,7 +30675,7 @@
      "confidence": 0.352,
      "atr_pct": 0.025894,
      "rs_60": -0.00038,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -30675,7 +30765,7 @@
      "confidence": 0.35,
      "atr_pct": 0.057713,
      "rs_60": -0.320526,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -30768,7 +30858,7 @@
      "confidence": 0.35,
      "atr_pct": 0.045814,
      "rs_60": -0.137667,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -30861,7 +30951,7 @@
      "confidence": 0.35,
      "atr_pct": 0.069866,
      "rs_60": -0.337666,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -30954,7 +31044,7 @@
      "confidence": 0.332,
      "atr_pct": 0.024909,
      "rs_60": 0.007599,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "MACD di bawah sinyal & di bawah nol",
@@ -31046,7 +31136,7 @@
      "confidence": 0.328,
      "atr_pct": 0.035451,
      "rs_60": 0.009016,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "ADX 37: tren turun kuat",
@@ -31138,7 +31228,7 @@
      "confidence": 0.326,
      "atr_pct": 0.048973,
      "rs_60": -0.030146,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -31230,7 +31320,7 @@
      "confidence": 0.322,
      "atr_pct": 0.032861,
      "rs_60": 0.011704,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "ADX 37: tren turun kuat",
@@ -31322,7 +31412,7 @@
      "confidence": 0.309,
      "atr_pct": 0.024987,
      "rs_60": 0.056952,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "ADX 25: tren turun kuat",
@@ -31415,7 +31505,7 @@
      "confidence": 0.307,
      "atr_pct": 0.021862,
      "rs_60": 0.057393,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "ADX 34: tren turun kuat",
@@ -31508,7 +31598,7 @@
      "confidence": 0.306,
      "atr_pct": 0.03897,
      "rs_60": -0.022164,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -31600,7 +31690,7 @@
      "confidence": 0.302,
      "atr_pct": 0.036692,
      "rs_60": 0.079645,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA50",
       "ADX 23: tren turun kuat",
@@ -31702,7 +31792,7 @@
      "confidence": 0.91,
      "atr_pct": 0.06054,
      "rs_60": -0.176362,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "Momentum 12 bulan +94%",
@@ -31814,7 +31904,7 @@
      "confidence": 0.9,
      "atr_pct": 0.039437,
      "rs_60": 0.010827,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "Momentum 12 bulan +93%",
@@ -31926,7 +32016,7 @@
      "confidence": 0.581,
      "atr_pct": 0.03019,
      "rs_60": 0.177072,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "Momentum 12 bulan +29%",
@@ -32038,7 +32128,7 @@
      "confidence": 0.883,
      "atr_pct": 0.025889,
      "rs_60": 0.08074,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "Momentum 12 bulan +50%",
@@ -32150,7 +32240,7 @@
      "confidence": 0.88,
      "atr_pct": 0.034843,
      "rs_60": 0.128089,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "Momentum 12 bulan +59%",
@@ -32262,7 +32352,7 @@
      "confidence": 0.539,
      "atr_pct": 0.023046,
      "rs_60": 0.152338,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "Momentum 12 bulan +37%",
@@ -32374,7 +32464,7 @@
      "confidence": 0.82,
      "atr_pct": 0.03587,
      "rs_60": -0.013346,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "Momentum 12 bulan +112%",
@@ -32488,7 +32578,7 @@
      "confidence": 0.805,
      "atr_pct": 0.02957,
      "rs_60": 7e-05,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "Momentum 12 bulan +36%",
@@ -32602,7 +32692,7 @@
      "confidence": 0.79,
      "atr_pct": 0.039561,
      "rs_60": 0.076499,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "Momentum 12 bulan +44%",
@@ -32716,7 +32806,7 @@
      "confidence": 0.785,
      "atr_pct": 0.02619,
      "rs_60": 0.097583,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "Momentum 12 bulan +51%",
@@ -32830,7 +32920,7 @@
      "confidence": 0.777,
      "atr_pct": 0.047569,
      "rs_60": 0.199423,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "ROE 28.7% (profitabilitas tinggi)",
@@ -32936,7 +33026,7 @@
      "confidence": 0.501,
      "atr_pct": 0.021151,
      "rs_60": 0.28063,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "Momentum 12 bulan +38%",
@@ -33042,7 +33132,7 @@
      "confidence": 0.77,
      "atr_pct": 0.031209,
      "rs_60": 0.027943,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "Momentum 12 bulan +93%",
@@ -33150,7 +33240,7 @@
      "confidence": 0.77,
      "atr_pct": 0.034303,
      "rs_60": 0.069085,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "Momentum 12 bulan +75%",
@@ -33258,7 +33348,7 @@
      "confidence": 0.759,
      "atr_pct": 0.020868,
      "rs_60": 0.100949,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "ROE 15.5% (profitabilitas tinggi)",
@@ -33364,7 +33454,7 @@
      "confidence": 0.754,
      "atr_pct": 0.036016,
      "rs_60": -0.063965,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "ROE 16.5% (profitabilitas tinggi)",
@@ -33472,7 +33562,7 @@
      "confidence": 0.676,
      "atr_pct": 0.02145,
      "rs_60": 0.111991,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "Momentum 12 bulan +29%",
@@ -33578,7 +33668,7 @@
      "confidence": 0.481,
      "atr_pct": 0.022511,
      "rs_60": 0.14456,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "Momentum 12 bulan +31%",
@@ -33686,7 +33776,7 @@
      "confidence": 0.664,
      "atr_pct": 0.02822,
      "rs_60": -0.017513,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "ROE 19.9% (profitabilitas tinggi)",
@@ -33792,7 +33882,7 @@
      "confidence": 0.729,
      "atr_pct": 0.025526,
      "rs_60": 0.359109,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "Momentum 12 bulan +24%",
@@ -33900,7 +33990,7 @@
      "confidence": 0.729,
      "atr_pct": 0.020417,
      "rs_60": 0.190629,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "Momentum 12 bulan +50%",
@@ -34006,7 +34096,7 @@
      "confidence": 0.717,
      "atr_pct": 0.035323,
      "rs_60": 0.15088,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "Momentum 12 bulan +52%",
@@ -34114,7 +34204,7 @@
      "confidence": 0.643,
      "atr_pct": 0.020502,
      "rs_60": 0.09832,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "Momentum 12 bulan +35%",
@@ -34222,7 +34312,7 @@
      "confidence": 0.458,
      "atr_pct": 0.021911,
      "rs_60": 0.273989,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "Momentum 12 bulan +31%",
@@ -34330,7 +34420,7 @@
      "confidence": 0.63,
      "atr_pct": 0.020024,
      "rs_60": 0.188294,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "Momentum 12 bulan +34%",
@@ -34459,7 +34549,7 @@
      "confidence": 0.446,
      "atr_pct": 0.037054,
      "rs_60": 0.008895,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA200 (downtrend primer)",
       "ROE 1.9% (profitabilitas rendah)",
@@ -34551,7 +34641,7 @@
      "confidence": 0.45,
      "atr_pct": 0.031254,
      "rs_60": -0.135333,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA200 (downtrend primer)",
       "Momentum 12 bulan -23%",
@@ -34643,7 +34733,7 @@
      "confidence": 0.516,
      "atr_pct": 0.049573,
      "rs_60": 0.0873,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA200 (downtrend primer)",
       "Momentum 12 bulan -46%",
@@ -34735,7 +34825,7 @@
      "confidence": 0.435,
      "atr_pct": 0.075322,
      "rs_60": -0.452802,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA200 (downtrend primer)",
       "Momentum 12 bulan -54%",
@@ -34828,7 +34918,7 @@
      "confidence": 0.472,
      "atr_pct": 0.034486,
      "rs_60": -0.038218,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA200 (downtrend primer)",
       "ROE -10.5% (profitabilitas rendah)",
@@ -34921,7 +35011,7 @@
      "confidence": 0.402,
      "atr_pct": 0.050442,
      "rs_60": 0.093259,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA200 (downtrend primer)",
       "ROE -6.8% (profitabilitas rendah)",
@@ -35014,7 +35104,7 @@
      "confidence": 0.415,
      "atr_pct": 0.057713,
      "rs_60": -0.320526,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA200 (downtrend primer)",
       "Momentum 12 bulan -41%",
@@ -35106,7 +35196,7 @@
      "confidence": 0.412,
      "atr_pct": 0.032248,
      "rs_60": 0.046318,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA200 (downtrend primer)",
       "ROE -18.4% (profitabilitas rendah)",
@@ -35199,7 +35289,7 @@
      "confidence": 0.396,
      "atr_pct": 0.031302,
      "rs_60": 0.023948,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA200 (downtrend primer)",
       "Momentum 12 bulan -35%",
@@ -35292,7 +35382,7 @@
      "confidence": 0.428,
      "atr_pct": 0.052248,
      "rs_60": -0.369599,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA200 (downtrend primer)",
       "Momentum 12 bulan -42%",
@@ -35385,7 +35475,7 @@
      "confidence": 0.274,
      "atr_pct": 0.036281,
      "rs_60": -0.023985,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA200 (downtrend primer)",
       "Momentum 12 bulan -31%",
@@ -35478,7 +35568,7 @@
      "confidence": 0.371,
      "atr_pct": 0.033419,
      "rs_60": 0.023042,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA200 (downtrend primer)",
       "Momentum 12 bulan -30%",
@@ -35571,7 +35661,7 @@
      "confidence": 0.38,
      "atr_pct": 0.028942,
      "rs_60": 0.316188,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA200 (downtrend primer)",
       "Momentum 12 bulan -36%",
@@ -35664,7 +35754,7 @@
      "confidence": 0.298,
      "atr_pct": 0.046914,
      "rs_60": -0.116108,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA200 (downtrend primer)",
       "ROE -22.3% (profitabilitas rendah)",
@@ -35757,7 +35847,7 @@
      "confidence": 0.372,
      "atr_pct": 0.028734,
      "rs_60": 0.18256,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA200 (downtrend primer)",
       "Momentum 12 bulan -19%",
@@ -35850,7 +35940,7 @@
      "confidence": 0.37,
      "atr_pct": 0.031564,
      "rs_60": 0.208312,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA200 (downtrend primer)",
       "Momentum 12 bulan -33%",
@@ -35943,7 +36033,7 @@
      "confidence": 0.265,
      "atr_pct": 0.034658,
      "rs_60": -0.067732,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA200 (downtrend primer)",
       "ROE -13.4% (profitabilitas rendah)",
@@ -36036,7 +36126,7 @@
      "confidence": 0.323,
      "atr_pct": 0.036739,
      "rs_60": 0.131725,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA200 (downtrend primer)",
       "Momentum 12 bulan -25%",
@@ -36129,7 +36219,7 @@
      "confidence": 0.205,
      "atr_pct": 0.051373,
      "rs_60": -0.237642,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA200 (downtrend primer)",
       "Momentum 12 bulan -62%",
@@ -36222,7 +36312,7 @@
      "confidence": 0.313,
      "atr_pct": 0.029529,
      "rs_60": -0.003998,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA200 (downtrend primer)",
       "ROE 4.8% (profitabilitas rendah)",
@@ -36315,7 +36405,7 @@
      "confidence": 0.302,
      "atr_pct": 0.018047,
      "rs_60": 0.064239,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "reasons": [
       "Harga di bawah SMA200 (downtrend primer)",
       "Laba turun -15% YoY",
@@ -36408,7 +36498,7 @@
    "price": 342.01001,
    "chg_1d": 0.012583,
    "mcap": 4970151707735.84,
-   "avg_value_20d": 16258987212.091522,
+   "avg_value_20d": 16265596555.530243,
    "pe": 36.48998,
    "pb": 42.48412,
    "roe": 1.42257,
@@ -36434,7 +36524,7 @@
    "price": 290.160004,
    "chg_1d": 0.027151,
    "mcap": 3567227085021.9727,
-   "avg_value_20d": 10532159822.394104,
+   "avg_value_20d": 10533617876.412506,
    "pe": 13.711227,
    "pb": 4.894494,
    "roe": 0.44286,
@@ -36460,7 +36550,7 @@
    "price": 285.869995,
    "chg_1d": 0.026058,
    "mcap": 3514485719970.703,
-   "avg_value_20d": 6982201686.576538,
+   "avg_value_20d": 6983024992.162476,
    "pe": 13.520628,
    "pb": 4.826455,
    "roe": 0.44286,
@@ -36486,7 +36576,7 @@
    "price": 458.76001,
    "chg_1d": 0.014619,
    "mcap": 3406841085196.951,
-   "avg_value_20d": 13427365810.428009,
+   "avg_value_20d": 13428613637.654572,
    "pe": 22.039665,
    "pb": 6.665719,
    "roe": 0.34221,
@@ -36512,7 +36602,7 @@
    "price": 141.440002,
    "chg_1d": 0.001558,
    "mcap": 3394560058593.75,
-   "avg_value_20d": 44541907678.65009,
+   "avg_value_20d": 44571586741.562386,
    "pe": 13.27617,
    "pb": 10.757986,
    "roe": 1.17364,
@@ -36538,7 +36628,7 @@
    "price": 269.619995,
    "chg_1d": 0.01982,
    "mcap": 2915438297265.1934,
-   "avg_value_20d": 11227594392.737808,
+   "avg_value_20d": 11236125169.383316,
    "pe": 20.280518,
    "pb": 4.420072,
    "roe": 0.27416,
@@ -36564,7 +36654,7 @@
    "price": 399.790009,
    "chg_1d": 0.024236,
    "mcap": 1908449524518.6443,
-   "avg_value_20d": 12491479333.832245,
+   "avg_value_20d": 12492756662.909546,
    "pe": 37.588615,
    "pb": 14.867449,
    "roe": 0.46925,
@@ -36590,7 +36680,7 @@
    "price": 722.48999,
    "chg_1d": 0.014078,
    "mcap": 1846858717916.6765,
-   "avg_value_20d": 10004985166.97815,
+   "avg_value_20d": 10005682369.818726,
    "pe": 22.440123,
    "pb": 6.171892,
    "roe": 0.32264,
@@ -36616,7 +36706,7 @@
    "price": 391.540009,
    "chg_1d": -0.004551,
    "mcap": 1547662879952.848,
-   "avg_value_20d": 14021974876.483154,
+   "avg_value_20d": 14023353097.313232,
    "pe": 406.86667,
    "pb": 16.211264,
    "roe": 0.03844,
@@ -36720,7 +36810,7 @@
    "price": 800.0,
    "chg_1d": -0.0079,
    "mcap": 907947450400.0,
-   "avg_value_20d": 30255280080.543213,
+   "avg_value_20d": 30313096080.543213,
    "pe": 9.951265,
    "pb": 6.074867,
    "roe": 0.8826,
@@ -36746,7 +36836,7 @@
    "price": 504.940002,
    "chg_1d": -0.015404,
    "mcap": 835708814471.3074,
-   "avg_value_20d": 13327600180.963287,
+   "avg_value_20d": 13328801938.169098,
    "pe": 88.844025,
    "pb": 9.970744,
    "roe": 0.1196,
@@ -36902,7 +36992,7 @@
    "price": 131.5,
    "chg_1d": 0.004047,
    "mcap": 518431936196.0,
-   "avg_value_20d": 3510008992.892075,
+   "avg_value_20d": 3516289432.892075,
    "pe": 31.5,
    "pb": 9.030881,
    "roe": 0.3038,
@@ -36954,7 +37044,7 @@
    "price": 207.039993,
    "chg_1d": 0.01361,
    "mcap": 498862340839.91394,
-   "avg_value_20d": 3710225228.204956,
+   "avg_value_20d": 3713216956.107941,
    "pe": 117.07896,
    "pb": 38.180653,
    "roe": 0.40907,
@@ -37006,7 +37096,7 @@
    "price": 493.26001,
    "chg_1d": 0.011919,
    "mcap": 404966468017.5781,
-   "avg_value_20d": 3798901482.539215,
+   "avg_value_20d": 3799947193.759918,
    "pe": null,
    "pb": 12.561143,
    "roe": 0.02438,
@@ -37032,7 +37122,7 @@
    "price": 173.059998,
    "chg_1d": -0.007,
    "mcap": 401115545068.92975,
-   "avg_value_20d": 1648329323.350677,
+   "avg_value_20d": 1649846194.229279,
    "pe": 25.879519,
    "pb": 7.328244,
    "roe": 0.29609,
@@ -37058,7 +37148,7 @@
    "price": 92.779999,
    "chg_1d": -0.006425,
    "mcap": 399130493389.95435,
-   "avg_value_20d": 1960136087.15786,
+   "avg_value_20d": 1969175642.438927,
    "pe": 27.369501,
    "pb": 10.74364,
    "roe": 0.40593,
@@ -37110,7 +37200,7 @@
    "price": 120.980003,
    "chg_1d": 0.004317,
    "mcap": 377180329871.01886,
-   "avg_value_20d": 4240227272.053032,
+   "avg_value_20d": 4240910809.071999,
    "pe": 16.819876,
    "pb": 4.072333,
    "roe": 0.31636,
@@ -37214,7 +37304,7 @@
    "price": 46.900002,
    "chg_1d": 0.007302,
    "mcap": 323619812910.2834,
-   "avg_value_20d": 2210162077.72171,
+   "avg_value_20d": 2210242511.224327,
    "pe": 10.551312,
    "pb": 1.126226,
    "roe": 0.1073,
@@ -37240,7 +37330,7 @@
    "price": 59.200001,
    "chg_1d": 0.006803,
    "mcap": 314648004055.0232,
-   "avg_value_20d": 5949621286.494865,
+   "avg_value_20d": 5950594830.507412,
    "pe": null,
    "pb": 2.371424,
    "roe": -0.0962,
@@ -37266,7 +37356,7 @@
    "price": 348.730011,
    "chg_1d": 0.004175,
    "mcap": 312469974978.02844,
-   "avg_value_20d": 2369072411.491241,
+   "avg_value_20d": 2371222332.008972,
    "pe": 19.400345,
    "pb": 3.085074,
    "roe": 0.15773,
@@ -37292,7 +37382,7 @@
    "price": 230.669998,
    "chg_1d": 0.019761,
    "mcap": 291429014301.09125,
-   "avg_value_20d": 1578399520.514984,
+   "avg_value_20d": 1580466323.698578,
    "pe": 51.067024,
    "pb": 14.632048,
    "roe": 0.33519,
@@ -37344,7 +37434,7 @@
    "price": 205.410004,
    "chg_1d": 0.018394,
    "mcap": 277188587906.4789,
-   "avg_value_20d": 837553933.773956,
+   "avg_value_20d": 837673071.57608,
    "pe": 32.463413,
    "pb": 3.890448,
    "roe": 0.1285,
@@ -37474,7 +37564,7 @@
    "price": 256.119995,
    "chg_1d": 0.003841,
    "mcap": 263956375926.31042,
-   "avg_value_20d": 3347680622.385635,
+   "avg_value_20d": 3347888079.58168,
    "pe": null,
    "pb": 40.395676,
    "roe": 0.02327,
@@ -37526,7 +37616,7 @@
    "price": 63.07,
    "chg_1d": 0.025028,
    "mcap": 258985973449.05878,
-   "avg_value_20d": 2553093235.983677,
+   "avg_value_20d": 2553328487.082539,
    "pe": 17.175953,
    "pb": 8.212283,
    "roe": 0.53463,
@@ -37578,7 +37668,7 @@
    "price": 317.75,
    "chg_1d": -0.032017,
    "mcap": 250109785685.25,
-   "avg_value_20d": 2606008949.48822,
+   "avg_value_20d": 2606178945.73822,
    "pe": 22.9897,
    "pb": 8.77958,
    "roe": 0.4337,
@@ -37604,7 +37694,7 @@
    "price": 191.130005,
    "chg_1d": -0.030683,
    "mcap": 238754059329.46777,
-   "avg_value_20d": 2603282410.814285,
+   "avg_value_20d": 2603403778.367386,
    "pe": 25.524591,
    "pb": 15.382612,
    "roe": 0.7012,
@@ -37734,7 +37824,7 @@
    "price": 355.679993,
    "chg_1d": 0.004037,
    "mcap": 221777911256.47412,
-   "avg_value_20d": 3272746458.365631,
+   "avg_value_20d": 3273132371.157684,
    "pe": 12.285831,
    "pb": null,
    "roe": null,
@@ -37760,7 +37850,7 @@
    "price": 822.169983,
    "chg_1d": 0.005516,
    "mcap": 217609538829.9303,
-   "avg_value_20d": 2721252111.163635,
+   "avg_value_20d": 2730353532.874451,
    "pe": 18.539248,
    "pb": 16.42118,
    "roe": 0.93035,
@@ -37812,7 +37902,7 @@
    "price": 299.529999,
    "chg_1d": -0.008901,
    "mcap": 200850445132.99506,
-   "avg_value_20d": 899729188.924103,
+   "avg_value_20d": 900731116.77002,
    "pe": 16.31493,
    "pb": 5.428218,
    "roe": 0.35934,
@@ -38306,7 +38396,7 @@
    "price": 23.57,
    "chg_1d": -0.002117,
    "mcap": 158778676760.00146,
-   "avg_value_20d": 1110933285.652323,
+   "avg_value_20d": 1111176174.499178,
    "pe": 12.054053,
    "pb": 1.412107,
    "roe": 0.11613,
@@ -38332,7 +38422,7 @@
    "price": 174.899994,
    "chg_1d": -0.001712,
    "mcap": 157406146706.9702,
-   "avg_value_20d": 4304766536.961136,
+   "avg_value_20d": 4305926123.92067,
    "pe": 46.322983,
    "pb": 8.83283,
    "roe": 0.08645,
@@ -38410,7 +38500,7 @@
    "price": 429.899994,
    "chg_1d": 0.029725,
    "mcap": 149022132252.45465,
-   "avg_value_20d": 978584962.158203,
+   "avg_value_20d": 978982619.652557,
    "pe": 49.54254,
    "pb": 8.711272,
    "roe": 0.17932,
@@ -38436,7 +38526,7 @@
    "price": 26.110001,
    "chg_1d": 0.012408,
    "mcap": 148823184447.54462,
-   "avg_value_20d": 1063068780.307493,
+   "avg_value_20d": 1063933674.077711,
    "pe": 38.536232,
    "pb": 1.702959,
    "roe": 0.04468,
@@ -38462,7 +38552,7 @@
    "price": 195.130005,
    "chg_1d": 0.027974,
    "mcap": 143363915348.7799,
-   "avg_value_20d": 1138849519.371872,
+   "avg_value_20d": 1139177337.780075,
    "pe": 53.793106,
    "pb": 56.096764,
    "roe": 1.53077,
@@ -38540,7 +38630,7 @@
    "price": 366.450012,
    "chg_1d": 0.003698,
    "mcap": 137170766494.42584,
-   "avg_value_20d": 2216544466.740875,
+   "avg_value_20d": 2216746014.247589,
    "pe": 11.015125,
    "pb": 12.528906,
    "roe": 1.29596,
@@ -38670,7 +38760,7 @@
    "price": 224.520004,
    "chg_1d": -0.0069,
    "mcap": 129705206468.20068,
-   "avg_value_20d": 631807572.333221,
+   "avg_value_20d": 632283554.742279,
    "pe": 11.088575,
    "pb": 3.699295,
    "roe": 0.33239,
@@ -38774,7 +38864,7 @@
    "price": 155.350006,
    "chg_1d": -0.014652,
    "mcap": 123658604858.39844,
-   "avg_value_20d": 1801356674.230194,
+   "avg_value_20d": 1801442893.483582,
    "pe": 14.358289,
    "pb": 3.130526,
    "roe": 0.19033,
@@ -38800,7 +38890,7 @@
    "price": 60.419998,
    "chg_1d": 0.009861,
    "mcap": 123371477650.57297,
-   "avg_value_20d": 1409423623.20303,
+   "avg_value_20d": 1409510930.100384,
    "pe": 34.70482,
    "pb": 4.247585,
    "roe": 0.12334,
@@ -38852,7 +38942,7 @@
    "price": 1059.040039,
    "chg_1d": 6.6e-05,
    "mcap": 122273229952.58594,
-   "avg_value_20d": 774418713.192139,
+   "avg_value_20d": 776261442.860107,
    "pe": 26.91024,
    "pb": null,
    "roe": null,
@@ -38930,7 +39020,7 @@
    "price": 946.02002,
    "chg_1d": 0.006736,
    "mcap": 119290092468.72803,
-   "avg_value_20d": 585563537.897339,
+   "avg_value_20d": 591135595.812378,
    "pe": 32.067604,
    "pb": 7.191806,
    "roe": 0.24953,
@@ -38982,7 +39072,7 @@
    "price": 55.75,
    "chg_1d": 0.014005,
    "mcap": 113957785078.25,
-   "avg_value_20d": 933826688.520355,
+   "avg_value_20d": 936355787.270355,
    "pe": 11.862527,
    "pb": 4.672489,
    "roe": 0.44005,
@@ -39034,7 +39124,7 @@
    "price": 151.25,
    "chg_1d": -0.012857,
    "mcap": 112484815121.25,
-   "avg_value_20d": 1066448444.671402,
+   "avg_value_20d": 1071269538.421402,
    "pe": 16.424887,
    "pb": null,
    "roe": null,
@@ -39060,7 +39150,7 @@
    "price": 313.809998,
    "chg_1d": 0.004899,
    "mcap": 112323231264.17798,
-   "avg_value_20d": 644189212.43866,
+   "avg_value_20d": 647741541.611023,
    "pe": 25.656559,
    "pb": 4.212219,
    "roe": 0.16131,
@@ -39190,7 +39280,7 @@
    "price": 1029.859985,
    "chg_1d": -3.9e-05,
    "mcap": 106536810554.3905,
-   "avg_value_20d": 894445096.340942,
+   "avg_value_20d": 898806553.378906,
    "pe": 22.335543,
    "pb": 3.026,
    "roe": 0.14948,
@@ -39216,7 +39306,7 @@
    "price": 91.849998,
    "chg_1d": -0.005091,
    "mcap": 104554223665.06927,
-   "avg_value_20d": 10412233223.24356,
+   "avg_value_20d": 10414355876.708298,
    "pe": 5.258951,
    "pb": 5.225208,
    "roe": 1.41174,
@@ -39372,7 +39462,7 @@
    "price": 79.110001,
    "chg_1d": 0.001266,
    "mcap": 101219203793.60907,
-   "avg_value_20d": 923869000.681114,
+   "avg_value_20d": 924059655.782585,
    "pe": 9.044135,
    "pb": 1.238233,
    "roe": 0.14364,
@@ -39450,7 +39540,7 @@
    "price": 245.660004,
    "chg_1d": 0.020352,
    "mcap": 99399190200.26627,
-   "avg_value_20d": 2598357703.284073,
+   "avg_value_20d": 2598507555.886307,
    "pe": null,
    "pb": 12.919105,
    "roe": -0.34502,
@@ -39502,7 +39592,7 @@
    "price": 280.730011,
    "chg_1d": 0.025797,
    "mcap": 98707059190.8064,
-   "avg_value_20d": 1061387753.707123,
+   "avg_value_20d": 1062924750.517273,
    "pe": 19.475885,
    "pb": 2.604153,
    "roe": 0.18344,
@@ -39528,7 +39618,7 @@
    "price": 362.5,
    "chg_1d": 0.007476,
    "mcap": 98702326500.0,
-   "avg_value_20d": 1039511078.21701,
+   "avg_value_20d": 1050367953.21701,
    "pe": 6.819199,
    "pb": 3.972937,
    "roe": 0.6046,
@@ -39554,7 +39644,7 @@
    "price": 207.550003,
    "chg_1d": 0.000289,
    "mcap": 98693000020.00456,
-   "avg_value_20d": 526753444.20105,
+   "avg_value_20d": 529240930.987625,
    "pe": 24.917675,
    "pb": 6.667746,
    "roe": 0.27242,
@@ -39762,7 +39852,7 @@
    "price": 235.419998,
    "chg_1d": -0.004019,
    "mcap": 93611211196.62872,
-   "avg_value_20d": 487029798.215942,
+   "avg_value_20d": 488568267.903976,
    "pe": 31.007874,
    "pb": 9.523963,
    "roe": 0.31679,
@@ -39788,7 +39878,7 @@
    "price": 26.23,
    "chg_1d": -0.014651,
    "mcap": 93142894541.5283,
-   "avg_value_20d": 846268003.952351,
+   "avg_value_20d": 848534275.9128,
    "pe": 8.266027,
    "pb": 0.989222,
    "roe": 0.11432,
@@ -39892,7 +39982,7 @@
    "price": 115.610001,
    "chg_1d": 0.017067,
    "mcap": 91411814623.38963,
-   "avg_value_20d": 546047714.815254,
+   "avg_value_20d": 546143093.065758,
    "pe": 24.216038,
    "pb": 9.838929,
    "roe": 0.32381,
@@ -39918,7 +40008,7 @@
    "price": 472.570007,
    "chg_1d": -0.017281,
    "mcap": 90036400645.44678,
-   "avg_value_20d": 967767436.38031,
+   "avg_value_20d": 968046252.684631,
    "pe": 108.81265,
    "pb": 2.783573,
    "roe": 0.02678,
@@ -40256,7 +40346,7 @@
    "price": 52.619999,
    "chg_1d": 0.004198,
    "mcap": 81992946707.15341,
-   "avg_value_20d": 470645787.170773,
+   "avg_value_20d": 479235738.896408,
    "pe": 9.99802,
    "pb": 1.319621,
    "roe": 0.12843,
@@ -40308,7 +40398,7 @@
    "price": 78.589996,
    "chg_1d": -0.011322,
    "mcap": 81569893229.03442,
-   "avg_value_20d": 1630857292.170486,
+   "avg_value_20d": 1631103671.809006,
    "pe": 55.589928,
    "pb": 6.123791,
    "roe": 0.11846,
@@ -40412,7 +40502,7 @@
    "price": 202.610001,
    "chg_1d": -0.012092,
    "mcap": 78855812237.54883,
-   "avg_value_20d": 1241765153.263092,
+   "avg_value_20d": 1242203803.914413,
    "pe": 10.844006,
    "pb": 6.304735,
    "roe": 0.61327,
@@ -40438,7 +40528,7 @@
    "price": 351.769989,
    "chg_1d": 0.003366,
    "mcap": 78270354513.84415,
-   "avg_value_20d": 987720937.553101,
+   "avg_value_20d": 989479787.498169,
    "pe": 47.454792,
    "pb": null,
    "roe": null,
@@ -40516,7 +40606,7 @@
    "price": 91.43,
    "chg_1d": 0.074383,
    "mcap": 77125724002.32086,
-   "avg_value_20d": 890213881.249695,
+   "avg_value_20d": 891772762.754898,
    "pe": 17.700218,
    "pb": 1.093463,
    "roe": 0.06282,
@@ -40542,7 +40632,7 @@
    "price": 175.559998,
    "chg_1d": 0.02266,
    "mcap": 76540003605.96466,
-   "avg_value_20d": 759615291.044388,
+   "avg_value_20d": 761345434.820328,
    "pe": 71.4383,
    "pb": 6.82911,
    "roe": 0.10477,
@@ -40620,7 +40710,7 @@
    "price": 1532.540039,
    "chg_1d": -0.003336,
    "mcap": 74738912625.0,
-   "avg_value_20d": 1196808591.05896,
+   "avg_value_20d": 1201597778.68103,
    "pe": 70.619415,
    "pb": 16.73109,
    "roe": 0.24467,
@@ -40672,7 +40762,7 @@
    "price": 51.529999,
    "chg_1d": 0.012576,
    "mcap": 73942252080.3891,
-   "avg_value_20d": 746138526.934376,
+   "avg_value_20d": 746186192.183247,
    "pe": 20.079832,
    "pb": 3.268586,
    "roe": 0.15719,
@@ -40698,7 +40788,7 @@
    "price": 242.610001,
    "chg_1d": -0.000618,
    "mcap": 73908626400.26729,
-   "avg_value_20d": 349970241.079788,
+   "avg_value_20d": 350423921.78093,
    "pe": 33.34072,
    "pb": 5.999252,
    "roe": 0.1848,
@@ -40776,7 +40866,7 @@
    "price": 229.600006,
    "chg_1d": 0.009231,
    "mcap": 72865517669.80267,
-   "avg_value_20d": 644725809.693298,
+   "avg_value_20d": 645118425.703735,
    "pe": 10.772434,
    "pb": 3.076052,
    "roe": 0.44387,
@@ -40802,7 +40892,7 @@
    "price": 276.470001,
    "chg_1d": -0.004644,
    "mcap": 72841373727.87787,
-   "avg_value_20d": 1135270766.635895,
+   "avg_value_20d": 1136683528.342133,
    "pe": 15.537848,
    "pb": 3.960654,
    "roe": 0.25641,
@@ -40984,7 +41074,7 @@
    "price": 86.639999,
    "chg_1d": 0.004755,
    "mcap": 69489501737.5883,
-   "avg_value_20d": 605978284.188423,
+   "avg_value_20d": 606304483.786125,
    "pe": 26.328222,
    "pb": null,
    "roe": null,
@@ -41036,7 +41126,7 @@
    "price": 272.350006,
    "chg_1d": -0.004532,
    "mcap": 68646632820.20935,
-   "avg_value_20d": 1358546612.845688,
+   "avg_value_20d": 1372030661.647873,
    "pe": 19.013376,
    "pb": 5.038992,
    "roe": 0.28674,
@@ -41140,7 +41230,7 @@
    "price": 75.050003,
    "chg_1d": 0.026114,
    "mcap": 67581873086.93129,
-   "avg_value_20d": 1351053421.99955,
+   "avg_value_20d": 1351320224.760399,
    "pe": 30.88406,
    "pb": 5.75946,
    "roe": 0.21453,
@@ -41296,7 +41386,7 @@
    "price": 45.540001,
    "chg_1d": 0.011775,
    "mcap": 66009011856.91237,
-   "avg_value_20d": 695340029.184589,
+   "avg_value_20d": 696160432.301083,
    "pe": 19.261604,
    "pb": 2.581722,
    "roe": 0.14116,
@@ -41582,7 +41672,7 @@
    "price": 105.849998,
    "chg_1d": -0.000472,
    "mcap": 60863749122.61963,
-   "avg_value_20d": 423815214.071236,
+   "avg_value_20d": 423884016.570244,
    "pe": 60.819767,
    "pb": 5.544014,
    "roe": 0.09333,
@@ -41608,7 +41698,7 @@
    "price": 440.109985,
    "chg_1d": 0.015857,
    "mcap": 60295067993.16406,
-   "avg_value_20d": 644189393.550415,
+   "avg_value_20d": 646130278.585815,
    "pe": 17.68072,
    "pb": 4.356048,
    "roe": 0.25047,
@@ -42180,7 +42270,7 @@
    "price": 66.190002,
    "chg_1d": 0.007152,
    "mcap": 51283917585.14801,
-   "avg_value_20d": 362071655.414696,
+   "avg_value_20d": 362195099.769249,
    "pe": null,
    "pb": 1.430883,
    "roe": -0.00394,
@@ -42284,7 +42374,7 @@
    "price": 148.899994,
    "chg_1d": 0.064636,
    "mcap": 50535866227.19925,
-   "avg_value_20d": 643986555.645981,
+   "avg_value_20d": 644062494.642868,
    "pe": 17.48919,
    "pb": 11.311948,
    "roe": 0.46329,
@@ -42362,7 +42452,7 @@
    "price": 12.5,
    "chg_1d": 0.053963,
    "mcap": 49915218325.0,
-   "avg_value_20d": 701194713.241329,
+   "avg_value_20d": 701205338.241329,
    "pe": null,
    "pb": 1.229721,
    "roe": -0.18432,
@@ -42388,7 +42478,7 @@
    "price": 103.650002,
    "chg_1d": 0.00475,
    "mcap": 49526781820.756325,
-   "avg_value_20d": 412796393.554993,
+   "avg_value_20d": 412891233.306389,
    "pe": 22.88787,
    "pb": 2.41361,
    "roe": 0.11021,
@@ -42414,7 +42504,7 @@
    "price": 32.389999,
    "chg_1d": 0.020157,
    "mcap": 48109152064.749435,
-   "avg_value_20d": 925922107.237644,
+   "avg_value_20d": 926165518.083057,
    "pe": 16.25,
    "pb": 3.293384,
    "roe": 0.21563,
@@ -42726,7 +42816,7 @@
    "price": 637.0,
    "chg_1d": 0.001903,
    "mcap": 45545500000.0,
-   "avg_value_20d": 338113530.798645,
+   "avg_value_20d": 339129545.798645,
    "pe": 32.92082,
    "pb": null,
    "roe": null,
@@ -42752,7 +42842,7 @@
    "price": 190.850006,
    "chg_1d": 0.001469,
    "mcap": 44982686670.12753,
-   "avg_value_20d": 552069595.027008,
+   "avg_value_20d": 552598249.543915,
    "pe": null,
    "pb": 97.80364,
    "roe": 0.21014,
@@ -43090,7 +43180,7 @@
    "price": 155.830002,
    "chg_1d": 0.007435,
    "mcap": 42397921938.879776,
-   "avg_value_20d": 297107666.02478,
+   "avg_value_20d": 298277949.338531,
    "pe": 12.191176,
    "pb": 1.651248,
    "roe": 0.13079,
@@ -43142,7 +43232,7 @@
    "price": 31.09,
    "chg_1d": -0.00512,
    "mcap": 41803929115.78122,
-   "avg_value_20d": 572802385.940008,
+   "avg_value_20d": 572821039.9401,
    "pe": 12.471366,
    "pb": 2.697732,
    "roe": 0.23998,
@@ -43298,7 +43388,7 @@
    "price": 209.970001,
    "chg_1d": -0.00019,
    "mcap": 39309216303.89209,
-   "avg_value_20d": 903530703.462219,
+   "avg_value_20d": 904479767.867737,
    "pe": null,
    "pb": 10.582959,
    "roe": -0.06769,
@@ -43376,7 +43466,7 @@
    "price": 135.369995,
    "chg_1d": 0.005198,
    "mcap": 39013125496.77173,
-   "avg_value_20d": 299012556.264114,
+   "avg_value_20d": 299322553.552933,
    "pe": 27.847965,
    "pb": 4.324477,
    "roe": 0.16185,
@@ -43870,7 +43960,7 @@
    "price": 128.229996,
    "chg_1d": -0.018147,
    "mcap": 34276735203.722626,
-   "avg_value_20d": 366211396.256714,
+   "avg_value_20d": 368002128.147049,
    "pe": 13.668699,
    "pb": 1.579788,
    "roe": 0.12124,
@@ -43896,7 +43986,7 @@
    "price": 241.25,
    "chg_1d": 0.001786,
    "mcap": 33933518378.75,
-   "avg_value_20d": 265304324.718246,
+   "avg_value_20d": 265592618.468246,
    "pe": 21.818014,
    "pb": 5.613147,
    "roe": 0.26401,
@@ -44130,7 +44220,7 @@
    "price": 14.69,
    "chg_1d": -0.002038,
    "mcap": 32353691412.89372,
-   "avg_value_20d": 415789183.26931,
+   "avg_value_20d": 418292579.547801,
    "pe": 10.940741,
    "pb": 0.985916,
    "roe": 0.08894,
@@ -44286,7 +44376,7 @@
    "price": 380.48999,
    "chg_1d": 0.000315,
    "mcap": 30895787207.03125,
-   "avg_value_20d": 248676512.111206,
+   "avg_value_20d": 249062709.451294,
    "pe": 30.659018,
    "pb": 3.432725,
    "roe": 0.11437,
@@ -44338,7 +44428,7 @@
    "price": 138.990005,
    "chg_1d": -0.015721,
    "mcap": 30353860372.655502,
-   "avg_value_20d": 415961852.610321,
+   "avg_value_20d": 417233611.160583,
    "pe": 17.236181,
    "pb": 3.253112,
    "roe": 0.20108,
@@ -44442,7 +44532,7 @@
    "price": 80.290001,
    "chg_1d": 0.014403,
    "mcap": 29944229868.826767,
-   "avg_value_20d": 549900457.181396,
+   "avg_value_20d": 550204354.834862,
    "pe": 30.581675,
    "pb": 11.293218,
    "roe": 0.3767,
@@ -44624,7 +44714,7 @@
    "price": 33.43,
    "chg_1d": 0.034664,
    "mcap": 29159733635.39337,
-   "avg_value_20d": 471997072.142172,
+   "avg_value_20d": 473014347.051458,
    "pe": 21.966442,
    "pb": 3.373879,
    "roe": 0.15275,
@@ -44702,7 +44792,7 @@
    "price": 115.68,
    "chg_1d": 0.001992,
    "mcap": 28126646274.520996,
-   "avg_value_20d": 259945222.065735,
+   "avg_value_20d": 260004797.265892,
    "pe": 28.261194,
    "pb": 8.558837,
    "roe": 0.32961,
@@ -45482,7 +45572,7 @@
    "price": 96.830002,
    "chg_1d": 0.033735,
    "mcap": 25637042249.736298,
-   "avg_value_20d": 1051645939.596519,
+   "avg_value_20d": 1051772302.748909,
    "pe": null,
    "pb": 1.715002,
    "roe": -0.04683,
@@ -45534,7 +45624,7 @@
    "price": 30.059999,
    "chg_1d": 0.022449,
    "mcap": 24863417398.786877,
-   "avg_value_20d": 338982713.788261,
+   "avg_value_20d": 339635466.676664,
    "pe": 11.237499,
    "pb": 2.006099,
    "roe": 0.18779,
@@ -45560,7 +45650,7 @@
    "price": 32.830002,
    "chg_1d": 0.0,
    "mcap": 24712712473.072433,
-   "avg_value_20d": 331735935.823708,
+   "avg_value_20d": 335565227.237282,
    "pe": 18.568966,
    "pb": 1.598714,
    "roe": 0.08879,
@@ -45586,7 +45676,7 @@
    "price": 63.650002,
    "chg_1d": -0.000785,
    "mcap": 24491707203.788704,
-   "avg_value_20d": 221116906.888409,
+   "avg_value_20d": 221623879.150562,
    "pe": 6.730075,
    "pb": 1.368558,
    "roe": 0.18756,
@@ -45761,32 +45851,6 @@
    }
   },
   {
-   "ticker": "HUBB",
-   "code": "HUBB",
-   "name": "Hubbell Incorporated",
-   "sector": "Industrials",
-   "price": 440.109985,
-   "chg_1d": 0.010818,
-   "mcap": 23253226479.899292,
-   "avg_value_20d": 223337577.002559,
-   "pe": 24.859386,
-   "pb": 5.301006,
-   "roe": 0.23429,
-   "div_yield": 0.0143,
-   "short": {
-    "score": 45.0,
-    "signal": "BUY"
-   },
-   "medium": {
-    "score": -10.7,
-    "signal": "HOLD"
-   },
-   "long": {
-    "score": -1.4,
-    "signal": "HOLD"
-   }
-  },
-  {
    "ticker": "GPN",
    "code": "GPN",
    "name": "Global Payments Inc.",
@@ -45887,6 +45951,32 @@
    },
    "long": {
     "score": -28.0,
+    "signal": "HOLD"
+   }
+  },
+  {
+   "ticker": "HUBB",
+   "code": "HUBB",
+   "name": "Hubbell Incorporated",
+   "sector": "Industrials",
+   "price": 432.309998,
+   "chg_1d": -0.017723,
+   "mcap": 22841113851.858215,
+   "avg_value_20d": 214651834.054555,
+   "pe": 24.859386,
+   "pb": 5.301006,
+   "roe": 0.23429,
+   "div_yield": 0.0143,
+   "short": {
+    "score": 30.0,
+    "signal": "BUY"
+   },
+   "medium": {
+    "score": -55.0,
+    "signal": "SELL"
+   },
+   "long": {
+    "score": -3.9,
     "signal": "HOLD"
    }
   },
@@ -46002,7 +46092,7 @@
    "price": 96.110001,
    "chg_1d": 0.016177,
    "mcap": 22041347777.094727,
-   "avg_value_20d": 242697715.380554,
+   "avg_value_20d": 242771720.081024,
    "pe": 20.487804,
    "pb": 2.072213,
    "roe": 0.09756,
@@ -46912,7 +47002,7 @@
    "price": 37.799999,
    "chg_1d": 0.015856,
    "mcap": 18070111219.280396,
-   "avg_value_20d": 185205808.846512,
+   "avg_value_20d": 185245498.845711,
    "pe": 33.49541,
    "pb": 12.550704,
    "roe": 0.36004,
@@ -47094,7 +47184,7 @@
    "price": 26.450001,
    "chg_1d": 0.014966,
    "mcap": 17436564360.100567,
-   "avg_value_20d": 828174479.824209,
+   "avg_value_20d": 828248804.326353,
    "pe": 4.594771,
    "pb": 1.173949,
    "roe": 0.32368,
@@ -47250,7 +47340,7 @@
    "price": 350.070007,
    "chg_1d": 0.012758,
    "mcap": 16774468023.64801,
-   "avg_value_20d": 313911553.344574,
+   "avg_value_20d": 316708612.703094,
    "pe": 349.15216,
    "pb": 4.765593,
    "roe": 0.01266,
@@ -47302,7 +47392,7 @@
    "price": 153.149994,
    "chg_1d": 0.024346,
    "mcap": 16460737619.637115,
-   "avg_value_20d": 369706429.181213,
+   "avg_value_20d": 369802913.677368,
    "pe": 8.289742,
    "pb": 1.365055,
    "roe": 0.18709,
@@ -47536,7 +47626,7 @@
    "price": 30.92,
    "chg_1d": -0.006427,
    "mcap": 15846500039.100647,
-   "avg_value_20d": 115657692.622023,
+   "avg_value_20d": 115778435.222321,
    "pe": 15.182741,
    "pb": 1.288835,
    "roe": 0.10417,
@@ -47718,7 +47808,7 @@
    "price": 87.779999,
    "chg_1d": -0.008808,
    "mcap": 14918816211.193085,
-   "avg_value_20d": 95178978.203163,
+   "avg_value_20d": 95836889.294014,
    "pe": 97.20225,
    "pb": 3.059918,
    "roe": 0.03187,
@@ -47796,7 +47886,7 @@
    "price": 300.48999,
    "chg_1d": 0.0019,
    "mcap": 14744097577.821533,
-   "avg_value_20d": 128386559.211273,
+   "avg_value_20d": 129238448.333588,
    "pe": 14.18474,
    "pb": 2.425498,
    "roe": 0.18265,
@@ -47822,7 +47912,7 @@
    "price": 105.07,
    "chg_1d": -0.064964,
    "mcap": 14695362183.547325,
-   "avg_value_20d": 329376479.567528,
+   "avg_value_20d": 329514121.267128,
    "pe": 17.305515,
    "pb": 17.809816,
    "roe": 1.39781,
@@ -48056,7 +48146,7 @@
    "price": 33.130001,
    "chg_1d": 0.087656,
    "mcap": 13329436106.38263,
-   "avg_value_20d": 163734455.692816,
+   "avg_value_20d": 163858858.846827,
    "pe": 71.64286,
    "pb": 1.516404,
    "roe": 0.02155,
@@ -48160,7 +48250,7 @@
    "price": 614.039978,
    "chg_1d": -0.030198,
    "mcap": 13128745173.364197,
-   "avg_value_20d": 419872090.01709,
+   "avg_value_20d": 420519902.193909,
    "pe": 16.794054,
    "pb": null,
    "roe": null,
@@ -48576,7 +48666,7 @@
    "price": 57.990002,
    "chg_1d": -0.000689,
    "mcap": 10857409734.307652,
-   "avg_value_20d": 233442467.533779,
+   "avg_value_20d": 233481320.834904,
    "pe": 19.216171,
    "pb": 1.315462,
    "roe": 0.0722,
@@ -55205,6 +55295,6 @@
  "sources": [
   "Anggota S&P 500 (sekarang & riwayat masuk/keluar): github.com/fja05680/sp500 (MIT), bersumber dari Wikipedia",
   "Harga OHLCV harian, jumlah saham, fundamental & kurs USD/IDR: Yahoo Finance via yfinance (open source, Apache-2.0)",
-  "Kurs USD/IDR 18.426 (Yahoo IDR=X, 2026-12-22); hanya untuk tampilan setara Rupiah"
+  "Kurs USD/IDR 18.440 (Yahoo IDR=X, 2026-12-23); hanya untuk tampilan setara Rupiah"
  ]
 }
