@@ -8715,11 +8715,11 @@
   "name": "BXP, Inc.",
   "sector": "Real Estate",
   "industry": "REIT - Office",
-  "pe": 18.787426,
-  "pb": 1.929997,
+  "pe": 19.116766,
+  "pb": 1.96383,
   "roe": 0.08957,
   "der": 2.22013,
-  "div_yield_raw": 4.46,
+  "div_yield_raw": 4.39,
   "eps_ttm": 3.34,
   "bvps": 32.513,
   "fin_currency": "USD",
@@ -8727,7 +8727,7 @@
   "eps_growth": null,
   "rev_growth": 0.053,
   "shares": 159713264.0,
-  "ts": "2026-12-19T01:31:48"
+  "ts": "2026-12-26T02:32:38"
  },
  "ERIE": {
   "name": "Erie Indemnity Company",

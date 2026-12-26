@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 09:43",
+ "generated_at": "2026-12-26 09:31",
  "as_of": "2026-12-24",
  "demo": false,
  "params": {
@@ -23,8 +23,8 @@
   }
  },
  "fx": {
-  "usd_idr": 18347.0,
-  "date": "2026-12-25"
+  "usd_idr": 18449.0,
+  "date": "2026-12-24"
  },
  "market": {
   "bench": 7430.930176,
@@ -32963,7 +32963,7 @@
    "price": 444.820007,
    "chg_1d": 0.00404,
    "mcap": 23502080655.675354,
-   "avg_value_20d": 204368900.360207,
+   "avg_value_20d": 204369011.565208,
    "pe": 26.449553,
    "pb": 5.701362,
    "roe": 0.23429,
@@ -36058,10 +36058,10 @@
    "chg_1d": 0.009646,
    "mcap": 10197691662.6969,
    "avg_value_20d": 75638420.852318,
-   "pe": 18.787426,
-   "pb": 1.929997,
+   "pe": 19.116766,
+   "pb": 1.96383,
    "roe": 0.08957,
-   "div_yield": 0.0446,
+   "div_yield": 0.0439,
    "short": {
     "score": 75.0,
     "signal": "STRONG BUY"
@@ -42721,6 +42721,6 @@
  "sources": [
   "Anggota S&P 500 (sekarang & riwayat masuk/keluar): github.com/fja05680/sp500 (MIT), bersumber dari Wikipedia",
   "Harga OHLCV harian, jumlah saham, fundamental & kurs USD/IDR: Yahoo Finance via yfinance (open source, Apache-2.0)",
-  "Kurs USD/IDR 18.347 (Yahoo IDR=X, 2026-12-25); hanya untuk tampilan setara Rupiah"
+  "Kurs USD/IDR 18.449 (Yahoo IDR=X, 2026-12-24); hanya untuk tampilan setara Rupiah"
  ]
 }
