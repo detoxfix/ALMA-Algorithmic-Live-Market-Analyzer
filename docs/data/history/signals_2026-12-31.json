@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01 10:02",
+ "generated_at": "2027-01-02 09:50",
  "as_of": "2026-12-31",
  "demo": false,
  "params": {
@@ -52292,7 +52292,7 @@
    "price": 428.600006,
    "chg_1d": -0.026551,
    "mcap": 22645096323.47946,
-   "avg_value_20d": 173462859.84769,
+   "avg_value_20d": 173474989.227863,
    "pe": 25.823462,
    "pb": 5.6661,
    "roe": 0.23429,
@@ -56243,10 +56243,10 @@
   "level": "BELUM CUKUP DATA"
  },
  "proposal": {
-  "generated_at": "2026-12-02 00:26",
+  "generated_at": "2027-01-01 15:21",
   "demo": false,
-  "universe": 482,
-  "holdout_from": "2026-06-01",
+  "universe": 478,
+  "holdout_from": "2026-06-30",
   "rules": {
    "holdout_months": 6,
    "block_months": 6,
@@ -56263,34 +56263,34 @@
    "short": {
     "tried": 16,
     "passed_selection": 0,
-    "select_cur": 0.003577,
-    "select_n": 11918,
-    "holdout_from": "2026-06-01",
+    "select_cur": 0.003444,
+    "select_n": 12239,
+    "holdout_from": "2026-06-30",
     "status": "tetap",
     "reason": "Dari 16 perubahan yang diuji, tidak ada yang konsisten lebih baik di semua periode. Parameter sekarang tetap dipakai."
    },
    "medium": {
     "tried": 18,
-    "passed_selection": 1,
-    "select_cur": 0.003745,
-    "select_n": 6168,
-    "holdout_from": "2026-06-01",
+    "passed_selection": 2,
+    "select_cur": 0.003455,
+    "select_n": 6324,
+    "holdout_from": "2026-06-30",
     "evidence": {
-     "select_cur": 0.003745,
-     "select_new": 0.00968,
-     "select_n_new": 4972,
+     "select_cur": 0.003455,
+     "select_new": 0.009255,
+     "select_n_new": 5123,
      "blocks_won": [
-      5,
+      6,
       8
      ],
-     "holdout_cur": -0.014411,
-     "holdout_new": -0.017067,
-     "holdout_n_cur": 748,
-     "holdout_n_new": 690,
-     "port_ret_cur": -0.09485,
-     "port_ret_new": -0.049939,
-     "port_dd_cur": -0.222723,
-     "port_dd_new": -0.245623
+     "holdout_cur": -0.012531,
+     "holdout_new": -0.01548,
+     "holdout_n_cur": 597,
+     "holdout_n_new": 557,
+     "port_ret_cur": -0.065825,
+     "port_ret_new": -0.00474,
+     "port_dd_cur": -0.229694,
+     "port_dd_new": -0.201045
     },
     "change": {
      "param": "trend_filter",
@@ -56301,7 +56301,7 @@
     "reason": "Kandidat terbaik (trend_filter none → sma200) gagal uji akhir: kalah di 6 bulan terakhir. Parameter sekarang tetap dipakai."
    }
   },
-  "seconds": 92
+  "seconds": 87
  },
  "backtest": {
   "generated_at": "2026-12-31T09:56:30",
